@@ -40,7 +40,7 @@ A cold run makes one CoinGecko request and four Solana RPC calls, then renders o
 | Market-cap buckets | Large, mid and small caps: token count and median 7-day change per bucket. The JSON and memo also carry each bucket's total market cap. |
 | Movers | Top 5 and bottom 5 by 7-day change. |
 | Basket table | Price, 24h, 7d and 30d change, and market cap for each token. |
-| Markdown memo | The same snapshot as a `.md` brief, with copy and download buttons. |
+| Markdown memo | The same snapshot as a `.md` brief, with `[CG]` / `[SOL]` source tags, plus copy and download buttons. |
 
 ## Quick start
 
@@ -54,7 +54,7 @@ node server.mjs
 
 Open <http://127.0.0.1:4175>. `npm start` runs the same command. The server binds to `127.0.0.1` only.
 
-The first load takes a few seconds while the CoinGecko request and the RPC calls complete. Without a key, market data comes from the public CoinGecko API.
+The first load waits for the CoinGecko request and the RPC calls to finish. Without a key, market data comes from the public CoinGecko API.
 
 ### CLI
 
@@ -201,7 +201,7 @@ breadth = positive 7-day changes / usable 7-day changes × 100
 
 **Dispersion.** The best 7-day change minus the worst, in percentage points. A wide spread with low breadth points to rotation rather than a uniform bid.
 
-**Market-cap buckets.** Large: $1B and above. Mid: $100M to below $1B. Small: below $100M. Missing market cap: unknown. Each bucket reports its token count, median 7-day change and total market cap.
+**Market-cap buckets.** Large: $1B and above. Mid: $100M to below $1B. Small: below $100M. A token without a market cap is not placed in a bucket. Each bucket reports its token count, median 7-day change and total market cap.
 
 **Context medians.** 24h and 30d medians are computed and included in the JSON; the dashboard and memo are built around the 7-day window.
 
@@ -240,7 +240,7 @@ The 40/65 thresholds are fixed labels, not statistical cutoffs, fitted values or
 
 ## Demo video
 
-A short walkthrough: start the server, read breadth and the median, compare the market-cap buckets, check the Solana pulse, and download the memo.
+A short walkthrough: start the server, read breadth and the median, compare the market-cap buckets, check the movers and the Solana pulse, and download the memo.
 
 [Demo page](https://kekcekol.github.io/portfolio/hackathons/longtail-solana-breadth/demo/) · [MP4](./demo/solana-breadth-demo.mp4)
 
@@ -249,6 +249,7 @@ Both live in `demo/` and ship with the submission. The video is under three minu
 ## Hackathon
 
 **Track:** Long Tail: Analytics, Data & Media — Superteam Earn × CoinGecko.
+
 **Deadline:** 15 December 2026.
 
 Built during the hackathon window, 1–15 December 2026. The repository contains the CoinGecko client, the Solana RPC client, the breadth calculations, the memo builder, the CLI, the HTTP server, the UI and these docs.
@@ -288,7 +289,7 @@ longtail-solana-breadth/
 ├── test/
 │   └── breadth.test.mjs  basket and memo tests
 ├── screenshots/          hero, dashboard, table, mobile
-└── demo/                 demo page and MP4 (added with the submission)
+└── demo/                 demo page and MP4
 ```
 
 ## Attribution
