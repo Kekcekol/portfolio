@@ -1,0 +1,5 @@
+.env
+out/
+node_modules/
+*.log
+demo/frames/

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solana Breadth — is the Solana trade broadening?</title>
+  <meta name="description" content="A breadth and rotation dashboard for a fixed basket of Solana ecosystem tokens, using CoinGecko data and Solana onchain pulse.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#dashboard">Skip to dashboard</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Solana Breadth home">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span>Solana Breadth<small>Breadth &amp; rotation dashboard</small></span>
+      </a>
+      <div class="header-meta">
+        <span class="pill">Long Tail · CoinGecko × Superteam</span>
+        <a class="ghost-link" href="https://github.com/Kekcekol/portfolio/tree/main/hackathons/longtail-solana-breadth" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="dashboard">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Analytics · Solana ecosystem</div>
+          <h1>Is the Solana trade <span class="grad">broadening?</span></h1>
+          <p class="hero-sub">
+            A repeatable breadth read for a fixed basket of Solana ecosystem tokens:
+            how many are moving up, how wide the move is, and what the chain itself is doing.
+          </p>
+          <div class="hero-actions">
+            <button class="run-btn" id="refreshBtn" type="button">Refresh snapshot <span aria-hidden="true">→</span></button>
+            <span class="hero-note" id="updatedAt">Loading…</span>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="How to read the dashboard">
+          <div class="hero-card-head"><span>Read it in four lines</span><span class="live">live data</span></div>
+          <ol class="read-list">
+            <li><b>Breadth</b> — share of the basket positive over 7 days. Above 65% is broad, below 40% is narrow.</li>
+            <li><b>Median</b> — the middle token's 7-day move; one large cap cannot hide a weak market.</li>
+            <li><b>Dispersion</b> — the gap between the best and worst 7-day move. Wide means rotation, not a uniform bid.</li>
+            <li><b>Pulse</b> — TPS, slot and circulating SOL straight from Solana RPC.</li>
+          </ol>
+          <div class="hero-card-foot">A heuristic dashboard, not a trading signal. Not financial advice.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="wrap">
+        <div class="error-box" id="errorBox" hidden role="alert"></div>
+        <div class="loading" id="loading">
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Reading the basket and the Solana pulse…</span>
+        </div>
+
+        <div class="kpis" id="kpis" hidden></div>
+
+        <article class="panel breadth-panel" id="breadthPanel" hidden>
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">Breadth</div>
+              <h2 id="breadthTitle">—</h2>
+            </div>
+            <span class="source-badge">CoinGecko API</span>
+          </div>
+          <div class="breadth-track"><span class="breadth-fill" id="breadthFill"></span><span class="breadth-marker" id="breadthMarker"></span></div>
+          <div class="breadth-scale"><span>0% narrow</span><span>40%</span><span>65%</span><span>100% broad</span></div>
+          <p class="breadth-copy" id="breadthCopy">—</p>
+        </article>
+
+        <div class="two-col">
+          <article class="panel chart-panel" id="chartPanel" hidden>
+            <div class="panel-head">
+              <div><div class="eyebrow">7-day returns</div><h3>Who is moving</h3></div>
+              <span class="source-badge">CoinGecko API</span>
+            </div>
+            <div class="chart" id="chart"></div>
+            <div class="chart-foot"><span>Sorted by 7-day change</span><span>Green = positive, red = negative</span></div>
+          </article>
+
+          <article class="panel" id="pulsePanel" hidden>
+            <div class="panel-head">
+              <div><div class="eyebrow">Solana pulse</div><h3>What the chain is doing</h3></div>
+              <span class="source-badge">Solana RPC</span>
+            </div>
+            <div class="pulse" id="pulse"></div>
+          </article>
+        </div>
+
+        <div class="two-col">
+          <article class="panel" id="bucketsPanel" hidden>
+            <div class="panel-head">
+              <div><div class="eyebrow">Market-cap buckets</div><h3>Large, mid, small</h3></div>
+            </div>
+            <div class="buckets" id="buckets"></div>
+          </article>
+          <article class="panel" id="moversPanel" hidden>
+            <div class="panel-head">
+              <div><div class="eyebrow">Movers</div><h3>Top and bottom 5</h3></div>
+            </div>
+            <div class="movers" id="movers"></div>
+          </article>
+        </div>
+
+        <article class="panel table-panel" id="tablePanel" hidden>
+          <div class="panel-head">
+            <div><div class="eyebrow">Tracked basket</div><h3>20 Solana names, one table</h3></div>
+            <span class="source-badge">CoinGecko API</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Token</th><th>Price</th><th>24h</th><th>7d</th><th>30d</th><th>Market cap</th></tr>
+              </thead>
+              <tbody id="tokenRows"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="panel memo-panel" id="memoPanel" hidden>
+          <div class="panel-head">
+            <div><div class="eyebrow">Markdown brief</div><h3>Ready for a weekly note</h3></div>
+            <div class="memo-actions">
+              <button class="small-btn" id="copyBtn" type="button">Copy</button>
+              <a class="small-btn" href="/api/memo" download>Download .md</a>
+            </div>
+          </div>
+          <pre class="memo" id="memo"></pre>
+        </article>
+
+        <div class="warnings" id="warnings" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>
+        Built for the Long Tail hackathon by CoinGecko API × Superteam. Market data by
+        <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer">CoinGecko API</a>;
+        Solana pulse via public JSON-RPC. The basket is curated, not exhaustive. This is a research tool, not financial advice.
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/Kekcekol/portfolio/tree/main/hackathons/longtail-solana-breadth" target="_blank" rel="noopener noreferrer">Source</a>
+        <a href="https://www.coingecko.com/en/api/attribution" target="_blank" rel="noopener noreferrer">Attribution</a>
+        <a href="#dashboard">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

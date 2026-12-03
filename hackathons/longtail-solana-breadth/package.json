@@ -1,0 +1,16 @@
+{
+  "name": "solana-breadth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A breadth and rotation dashboard for a fixed basket of Solana ecosystem tokens.",
+  "scripts": {
+    "start": "node server.mjs",
+    "agent": "node cli.mjs",
+    "test": "node --test",
+    "check": "node --check server.mjs && node --check cli.mjs && node --check agent/breadth.mjs && node --check agent/coingecko.mjs && node --check agent/solana.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
