@@ -97,6 +97,16 @@ The filename is `<SYMBOL>-<first 6 chars of mint>-memo.md`. `out/` is created on
 | `GET /api/analyze?mint=<mint>` | Full JSON report: token, chart, solana, rug, risk, metrics, warnings, sources, memo. |
 | `GET /api/memo?mint=<mint>` | The Markdown memo with a `content-disposition` filename. |
 
+The server keeps a 60-second in-memory cache of each full report, so repeated runs of the same mint inside a minute do not re-hit every upstream source.
+
+### Tests
+
+```bash
+npm test
+```
+
+Seven `node:test` cases cover mint validation, the risk rule set and the memo builder. They use fixed fixtures and make no network calls.
+
 ## Configuration
 
 Every variable is optional. Copy `.env.example` if you want a template; it ships with empty values.

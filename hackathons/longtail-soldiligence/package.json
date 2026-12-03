@@ -7,6 +7,7 @@
   "scripts": {
     "start": "node server.mjs",
     "agent": "node cli.mjs",
+    "test": "node --test",
     "check": "node --check server.mjs && node --check cli.mjs && node --check agent/agent.mjs && node --check agent/coingecko.mjs && node --check agent/solana.mjs && node --check agent/rugcheck.mjs && node --check agent/risk.mjs && node --check agent/memo.mjs"
   },
   "engines": {
