@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telegram-бот записи — демо</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Интерактивное демо Telegram-бота записи в стоматологию: услуга, дата, время, имя, телефон, подтверждение.">
+<style>
+:root{
+  --bg:#0d1117; --panel:#161b22; --panel2:#1c232c; --line:#2a333d; --ink:#e6edf3; --muted:#8b98a5;
+  --accent:#4cc2ff; --accent2:#2b9fd8; --green:#3fb950; --bubble:#1f6feb; --bubble2:#2b3a4a;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:clamp(14px,3vw,28px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0 18px;flex-wrap:wrap}
+.back{color:var(--muted);text-decoration:none;font-size:14px}
+.back:hover{color:var(--ink)}
+.pill{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:6px 10px;border-radius:999px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:22px;align-items:start}
+@media(max-width:880px){.grid{grid-template-columns:1fr}.side{order:2}}
+.phone{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 30px 80px -40px #000}
+.chat-head{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--panel2)}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#4cc2ff,#1f6feb);display:grid;place-items:center;font-weight:800;color:#08111a;flex:none}
+.chat-head h1{font-size:15px;margin:0;font-weight:700}
+.chat-head p{margin:0;font-size:12px;color:var(--green)}
+.chat-head .menu{margin-left:auto;color:var(--muted);font-size:20px;line-height:1}
+.chat{height:min(560px,62vh);overflow-y:auto;padding:18px 16px 8px;background:radial-gradient(circle at 20% 0%,#1a2430 0%,#0f141b 55%,#0d1117 100%)}
+.msg{display:flex;margin-bottom:10px;gap:8px}
+.msg .b{max-width:82%;padding:10px 13px;border-radius:14px;font-size:14.5px;white-space:pre-wrap;word-wrap:break-word}
+.msg.bot .b{background:var(--bubble2);border-bottom-left-radius:4px}
+.msg.user{justify-content:flex-end}
+.msg.user .b{background:var(--bubble);border-bottom-right-radius:4px}
+.msg .time{font-size:10px;color:#6e7b87;align-self:flex-end;margin:0 4px 2px}
+.buttons{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 12px 0}
+.buttons button{background:transparent;border:1px solid var(--accent);color:var(--accent);border-radius:10px;padding:8px 12px;font:inherit;font-size:13.5px;cursor:pointer}
+.buttons button:hover{background:rgba(76,194,255,.12)}
+.inputbar{display:flex;gap:8px;padding:12px 14px;border-top:1px solid var(--line);background:var(--panel2)}
+.inputbar input{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 13px;color:var(--ink);font:inherit;font-size:14px}
+.inputbar input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.inputbar button{background:var(--accent);border:0;color:#06131c;font-weight:800;border-radius:10px;padding:0 16px;cursor:pointer;font:inherit}
+.inputbar button:disabled{opacity:.35;cursor:not-allowed}
+.card{background:#0f1a24;border:1px solid #244055;border-radius:12px;padding:12px 14px;margin:6px 0}
+.card b{color:#fff}
+.card .row{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:4px 0;border-bottom:1px dashed #223241}
+.card .row:last-child{border-bottom:0}
+.card .row span:first-child{color:var(--muted)}
+.side{display:flex;flex-direction:column;gap:14px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.box h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.box ul{margin:0;padding-left:18px;font-size:14px;color:#c9d4de}
+.box li{margin-bottom:7px}
+.stack{display:flex;flex-wrap:wrap;gap:6px}
+.stack span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:4px 9px;color:var(--muted)}
+.code{font-family:ui-monospace,Consolas,monospace;font-size:12px;background:#0b1015;border:1px solid var(--line);border-radius:10px;padding:12px;overflow:auto;color:#b9c8d6;max-height:180px}
+.foot{color:#6e7b87;font-size:12px;padding:18px 0 30px;text-align:center}
+.reset{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:9px;padding:8px 12px;font:inherit;font-size:13px;cursor:pointer}
+.reset:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="back" href="../../index.html">← В портфолио</a>
+    <span class="pill">Демо · Telegram-бот</span>
+  </div>
+
+  <div class="grid">
+    <div class="phone">
+      <div class="chat-head">
+        <div class="avatar">ДХ</div>
+        <div><h1>Дентал Хаус · запись</h1><p>бот онлайн</p></div>
+        <div class="menu">⋯</div>
+      </div>
+      <div class="chat" id="chat" aria-live="polite"></div>
+      <div class="inputbar">
+        <input id="input" type="text" placeholder="Выберите вариант выше" disabled aria-label="Сообщение">
+        <button id="send" disabled>→</button>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="box">
+        <h2>Что умеет</h2>
+        <ul>
+          <li>Запись на услугу за 5 шагов</li>
+          <li>Проверка телефона и имени</li>
+          <li>Карточка заявки с номером</li>
+          <li>Цены и адрес без выхода из чата</li>
+          <li>Уведомление администратору</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h2>Стек</h2>
+        <div class="stack"><span>Node.js</span><span>Telegram Bot API</span><span>FSM</span><span>Webhook</span><span>Google Sheets</span></div>
+      </div>
+      <div class="box">
+        <h2>Исходник</h2>
+        <div class="code">bot.js — сценарий, валидация,
+уведомление админу.
+README.md — деплой и токен.</div>
+        <p style="margin:12px 0 0"><a href="bot.js" download>Скачать bot.js</a> · <a href="README.md" download>README</a></p>
+      </div>
+      <button class="reset" id="reset">Сбросить диалог</button>
+    </aside>
+  </div>
+  <div class="foot">Это интерактивное демо. Реальный бот отправляет заявку в Telegram-чат администратора.</div>
+</div>
+
+<script>
+const chat=document.getElementById('chat'),input=document.getElementById('input'),send=document.getElementById('send');
+const state={step:'start',service:'',date:'',time:'',name:'',phone:'',id:''};
+const now=()=>new Date().toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function scroll(){chat.scrollTop=chat.scrollHeight}
+function bot(text,extra=''){const d=document.createElement('div');d.className='msg bot';d.innerHTML='<div class="b">'+text+extra+'</div><div class="time">'+now()+'</div>';chat.appendChild(d);scroll()}
+function user(text){const d=document.createElement('div');d.className='msg user';const b=document.createElement('div');b.className='b';b.textContent=text;const t=document.createElement('div');t.className='time';t.textContent=now();d.appendChild(b);d.appendChild(t);chat.appendChild(d);scroll()}
+function buttons(items){const w=document.createElement('div');w.className='buttons';items.forEach(([label,val])=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>{w.remove();user(label);handle(val,label)};w.appendChild(b)});chat.appendChild(w);scroll()}
+function setInput(on,ph){input.disabled=!on;send.disabled=!on;input.placeholder=ph||'Сообщение';if(on)input.focus()}
+function reset(){chat.innerHTML='';Object.assign(state,{step:'start',service:'',date:'',time:'',name:'',phone:'',id:''});setInput(false);start()}
+function start(){
+  bot('Здравствуйте! Это бот клиники «Дентал Хаус». Помогу записаться на приём.');
+  bot('Что вас интересует?');
+  buttons([['Записаться','book'],['Цены','prices'],['Адрес','address']]);
+  state.step='menu';
+}
+function handle(val,label){
+  if(val==='book'){state.step='service';bot('Выберите услугу:');buttons([['Консультация','Консультация'],['Лечение кариеса','Лечение кариеса'],['Гигиена','Гигиена'],['Имплантация','Имплантация'],['Брекеты','Брекеты']]);return}
+  if(val==='prices'){bot('Актуальные цены:\n• Консультация — 0 ₽\n• Лечение кариеса — 4 500 ₽\n• Гигиена — 3 900 ₽\n• Имплантация — от 35 000 ₽\n• Брекеты — от 120 000 ₽');buttons([['Записаться','book'],['Адрес','address']]);return}
+  if(val==='address'){bot('Казань, ул. Профсоюзная, 12.\nПн–Пт 09:00–20:00, Сб 10:00–16:00.\nПарковка во дворе.');buttons([['Записаться','book'],['Цены','prices']]);return}
+  if(state.step==='service'){state.service=val;state.step='date';bot('Услуга: <b>'+val+'</b>.\nНа какую дату?');buttons([['Завтра',d(1)],['Послезавтра',d(2)],['Через неделю',d(7)]]);return}
+  if(state.step==='date'){state.date=label;state.step='time';bot('Дата: <b>'+label+'</b>.\nВыберите время:');buttons([['10:00','10:00'],['12:30','12:30'],['15:00','15:00'],['18:00','18:00']]);return}
+  if(state.step==='time'){state.time=val;state.step='name';bot('Отлично, '+state.date+', '+val+'.\nКак вас зовут?');setInput(true,'Ваше имя');return}
+  if(state.step==='phone'){state.phone=val;state.step='confirm';confirmCard();return}
+  if(val==='confirm'){state.step='menu';bot('Готово! Заявка <b>'+esc(state.id)+'</b> принята.\nАдминистратор свяжется с вами в течение 15 минут в рабочее время.');buttons([['Новая запись','book'],['Цены','prices']]);return}
+}
+function d(n){const x=new Date();x.setDate(x.getDate()+n);return x.toLocaleDateString('ru-RU',{day:'numeric',month:'long'})}
+function confirmCard(){
+  state.id='DH-'+Math.floor(1000+Math.random()*9000);
+  bot('Проверьте заявку:',`<div class="card"><div class="row"><span>Номер</span><b>${esc(state.id)}</b></div><div class="row"><span>Услуга</span><b>${esc(state.service)}</b></div><div class="row"><span>Дата</span><b>${esc(state.date)}</b></div><div class="row"><span>Время</span><b>${esc(state.time)}</b></div><div class="row"><span>Имя</span><b>${esc(state.name)}</b></div><div class="row"><span>Телефон</span><b>${esc(state.phone)}</b></div></div>`);
+  buttons([['Подтвердить','confirm'],['Изменить','book']]);
+}
+send.onclick=()=>{
+  const v=input.value.trim();if(!v)return;
+  user(v);input.value='';
+  if(state.step==='name'){state.name=v;state.step='phone';bot('Приятно познакомиться, '+esc(v)+'! Теперь телефон для связи:');setInput(true,'+7 (___) ___-__-__');return}
+  if(state.step==='phone'){const digits=v.replace(/\D/g,'');if(digits.length<10){bot('Похоже, в номере не хватает цифр. Попробуйте ещё раз, например: +7 900 123-45-67');return}state.phone=v;state.step='confirm';confirmCard();return}
+};
+input.addEventListener('keydown',e=>{if(e.key==='Enter')send.click()});
+document.getElementById('reset').onclick=reset;
+reset();
+</script>
+</body>
+</html>

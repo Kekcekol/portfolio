@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мониторинг цен — парсер и дашборд</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Демо парсера: 147 товаров из публичного каталога, фильтры, сортировка, статистика и экспорт CSV.">
+<style>
+:root{
+  --bg:#f4f6fb; --surface:#fff; --ink:#172033; --muted:#6b7688; --line:#e3e8f0;
+  --indigo:#4f46e5; --indigo2:#4338ca; --green:#0e9f6e; --amber:#d97706; --red:#dc2626;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--indigo)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,3vw,30px)}
+header{background:var(--surface);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.brand .mark{width:32px;height:32px;border-radius:9px;background:var(--indigo);color:#fff;display:grid;place-items:center;font-size:14px}
+.top nav{display:flex;gap:14px;font-size:13.5px}
+.top nav a{text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--indigo)}
+.hero{padding:38px 0 22px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--indigo);margin:0 0 10px}
+h1{font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.035em;line-height:1.05;margin:0 0 10px}
+.lead{color:var(--muted);max-width:70ch;margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat b{display:block;font-size:1.7rem;letter-spacing:-.03em;line-height:1.1}
+.stat span{font-size:12.5px;color:var(--muted)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:18px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.panel-head h2{margin:0;font-size:1.05rem;letter-spacing:-.01em}
+.panel-head .hint{font-size:12.5px;color:var(--muted)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.controls input,.controls select{border:1px solid var(--line);background:#fbfcfe;border-radius:9px;padding:10px 12px;font:inherit;font-size:14px;color:var(--ink);min-width:160px}
+.controls input:focus,.controls select:focus{outline:2px solid var(--indigo);outline-offset:1px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--indigo);color:#fff;border:1px solid var(--indigo);border-radius:9px;padding:10px 14px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--indigo2)}
+.btn.ghost{background:transparent;color:var(--indigo);border-color:var(--line)}
+.btn.ghost:hover{background:#f0f1ff}
+.chart{display:grid;gap:12px}
+.bar-row{display:grid;grid-template-columns:110px 1fr 90px;gap:12px;align-items:center;font-size:13px}
+.bar{height:12px;background:#eef0f7;border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--indigo),#8b7bf7);border-radius:999px}
+.bar-row .val{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:760px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f8f9fd;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap;position:sticky;top:0}
+tbody tr:hover{background:#fafbff}
+tbody tr:last-child td{border-bottom:0}
+td.price{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+td .cat{display:inline-block;font-size:11px;border-radius:999px;padding:3px 8px;background:#eef0ff;color:var(--indigo);white-space:nowrap}
+.rating{color:var(--amber);letter-spacing:1px;white-space:nowrap}
+.muted{color:var(--muted)}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);padding:26px 0 40px}
+code{font-family:var(--mono);font-size:12px;background:#eef0f7;padding:2px 6px;border-radius:5px}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../index.html"><span class="mark">P</span> Price Monitor</a>
+    <nav>
+      <a href="../../index.html">← Портфолио</a>
+      <a href="parser.mjs" download>parser.mjs</a>
+      <a href="README.md" download>README</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Демо · парсер + дашборд</p>
+    <h1>Мониторинг цен по каталогу</h1>
+    <p class="lead">147 товаров собраны скриптом с публичного демо-каталога. Ниже — фильтры, сортировка, статистика и экспорт CSV. Данные не выдуманы: их собрал <code>parser.mjs</code>.</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><b id="s-count">—</b><span>товаров в выборке</span></div>
+    <div class="stat"><b id="s-avg">—</b><span>средняя цена</span></div>
+    <div class="stat"><b id="s-min">—</b><span>минимум</span></div>
+    <div class="stat"><b id="s-max">—</b><span>максимум</span></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>Средняя цена по категориям</h2><span class="hint" id="updated">—</span></div>
+    <div class="chart" id="chart"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Товары</h2>
+      <span class="hint" id="shown">—</span>
+    </div>
+    <div class="controls">
+      <input id="q" type="search" placeholder="Поиск по названию" aria-label="Поиск">
+      <select id="cat" aria-label="Категория">
+        <option value="">Все категории</option>
+        <option value="laptops">Ноутбуки</option>
+        <option value="phones">Телефоны</option>
+        <option value="tablets">Планшеты</option>
+      </select>
+      <select id="sort" aria-label="Сортировка">
+        <option value="price-asc">Цена ↑</option>
+        <option value="price-desc">Цена ↓</option>
+        <option value="rating-desc">Рейтинг ↓</option>
+        <option value="reviews-desc">Отзывы ↓</option>
+        <option value="name-asc">Название A–Z</option>
+      </select>
+      <button class="btn ghost" id="csv">Экспорт CSV</button>
+    </div>
+    <div class="table-wrap" style="margin-top:14px">
+      <table>
+        <thead><tr><th>Товар</th><th>Категория</th><th>Цена</th><th>Рейтинг</th><th>Отзывы</th><th>Ссылка</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div class="empty" id="empty" hidden>Ничего не найдено. Измените фильтр.</div>
+  </section>
+
+  <div class="foot">
+    <span>Источник: webscraper.io/test-sites/e-commerce (публичный демо-каталог).</span>
+    <span>Парсер: Node.js · без зависимостей · запуск по cron</span>
+  </div>
+</main>
+
+<script>
+const state={data:[],q:"",cat:"",sort:"price-asc"};
+const money=n=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"}).format(n);
+const catName={laptops:"Ноутбуки",phones:"Телефоны",tablets:"Планшеты"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+fetch("data.json").then(r=>r.json()).then(d=>{
+  state.data=d.items||[];
+  document.getElementById("updated").textContent="Обновлено: "+new Date(d.generatedAt).toLocaleString("ru-RU");
+  render();
+}).catch(()=>{
+  document.getElementById("updated").textContent="Не удалось загрузить data.json";
+});
+
+function filtered(){
+  let a=state.data.slice();
+  const q=state.q.toLowerCase().trim();
+  if(q) a=a.filter(x=>x.name.toLowerCase().includes(q));
+  if(state.cat) a=a.filter(x=>x.category===state.cat);
+  const [key,dir]=state.sort.split("-");
+  a.sort((x,y)=>{
+    let v=0;
+    if(key==="price") v=x.price-y.price;
+    if(key==="rating") v=x.rating-y.rating;
+    if(key==="reviews") v=x.reviews-y.reviews;
+    if(key==="name") v=x.name.localeCompare(y.name);
+    return dir==="desc"?-v:v;
+  });
+  if(key==="name") return dir==="desc"?a.reverse():a;
+  return a;
+}
+
+function render(){
+  const a=filtered();
+  const prices=a.map(x=>x.price);
+  const avg=prices.length?prices.reduce((s,x)=>s+x,0)/prices.length:0;
+  document.getElementById("s-count").textContent=a.length;
+  document.getElementById("s-avg").textContent=money(avg);
+  document.getElementById("s-min").textContent=prices.length?money(Math.min(...prices)):"—";
+  document.getElementById("s-max").textContent=prices.length?money(Math.max(...prices)):"—";
+  document.getElementById("shown").textContent="Показано: "+a.length+" из "+state.data.length;
+
+  const cats={};
+  state.data.forEach(x=>{cats[x.category]=cats[x.category]||[];cats[x.category].push(x.price)});
+  const rows=Object.entries(cats).map(([c,arr])=>({c,avg:arr.reduce((s,x)=>s+x,0)/arr.length}));
+  const max=Math.max(...rows.map(r=>r.avg),1);
+  document.getElementById("chart").innerHTML=rows.map(r=>`
+    <div class="bar-row"><span>${catName[r.c]||r.c}</span><div class="bar"><i style="width:${(r.avg/max*100).toFixed(1)}%"></i></div><span class="val">${money(r.avg)}</span></div>`).join("");
+
+  const tbody=document.getElementById("rows");
+  tbody.innerHTML=a.slice(0,60).map(x=>`
+    <tr><td><b>${esc(x.name)}</b><br><span class="muted">${esc(x.description||"")}</span></td>
+    <td><span class="cat">${catName[x.category]||x.category}</span></td>
+    <td class="price">${money(x.price)}</td>
+    <td class="rating">${"★".repeat(x.rating)}${"☆".repeat(Math.max(0,5-x.rating))}</td>
+    <td>${x.reviews}</td>
+    <td><a href="${esc(x.url)}" target="_blank" rel="noopener">Открыть</a></td></tr>`).join("");
+  document.getElementById("empty").hidden=a.length>0;
+}
+
+document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value;render()});
+document.getElementById("cat").addEventListener("change",e=>{state.cat=e.target.value;render()});
+document.getElementById("sort").addEventListener("change",e=>{state.sort=e.target.value;render()});
+document.getElementById("csv").addEventListener("click",()=>{
+  const a=filtered();
+  const head=["name","category","price","rating","reviews","url"];
+  const lines=[head.join(",")].concat(a.map(x=>head.map(k=>`"${String(x[k]).replace(/"/g,'""')}"`).join(",")));
+  const blob=new Blob([lines.join("\n")],{type:"text/csv;charset=utf-8"});
+  const url=URL.createObjectURL(blob);const link=document.createElement("a");
+  link.href=url;link.download="prices.csv";link.click();URL.revokeObjectURL(url);
+});
+</script>
+</body>
+</html>

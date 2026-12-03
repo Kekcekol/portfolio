@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дентал Хаус — стоматология без боли и очередей</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Стоматология «Дентал Хаус»: лечение, гигиена, имплантация, брекеты. Запись онлайн за 30 секунд. Пример коммерческого лендинга.">
+<style>
+:root{
+  --paper:#f7f5f0; --surface:#ffffff; --ink:#14201d; --muted:#65736d;
+  --teal:#0e4f45; --teal2:#17705f; --mint:#e6f2ec; --coral:#e0653a;
+  --line:#dfe5df; --serif:Georgia,"Times New Roman",serif; --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:var(--teal2)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(18px,4vw,32px)}
+header{position:sticky;top:0;z-index:30;background:rgba(247,245,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;letter-spacing:-.02em}
+.brand .mark{width:34px;height:34px;border-radius:10px;background:var(--teal);display:grid;place-items:center}
+.brand .mark svg{width:20px;height:20px}
+.brand small{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.links{display:flex;gap:2px;align-items:center}
+.links a{text-decoration:none;color:var(--ink);font-size:14px;padding:9px 11px;border-radius:8px}
+.links a:hover{background:var(--mint);color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:10px;border:1px solid var(--teal);font-size:15px;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--teal2)}
+.btn.ghost{background:transparent;color:var(--teal);border-color:var(--line)}
+.btn.ghost:hover{background:var(--surface)}
+.burger{display:none;background:transparent;border:1px solid var(--line);border-radius:8px;padding:9px 12px;font:inherit;cursor:pointer}
+@media(max-width:880px){
+  .burger{display:block}
+  .links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 18px 18px}
+  .links.open{display:flex}
+  .links a{padding:12px 10px;font-size:16px}
+  .nav .btn{display:none}
+}
+.hero{padding:clamp(40px,7vw,78px) 0 clamp(36px,5vw,58px)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,58px);align-items:start}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--coral);font-weight:800;margin:0 0 14px}
+h1{font-family:var(--serif);font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.02;letter-spacing:-.03em;margin:0 0 18px}
+h1 em{font-style:normal;color:var(--teal2)}
+.lead{color:var(--muted);font-size:clamp(1rem,1.5vw,1.15rem);max-width:52ch;margin:0 0 24px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-top:18px}
+.trust span{display:inline-flex;align-items:center;gap:6px}
+.trust svg{width:15px;height:15px;color:var(--teal2)}
+.form-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 20px 50px -34px rgba(14,79,69,.5)}
+.form-card h2{font-family:var(--serif);font-size:1.55rem;margin:0 0 6px;letter-spacing:-.02em}
+.form-card p.note{font-size:13px;color:var(--muted);margin:0 0 18px}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.field input,.field select{width:100%;border:1px solid var(--line);border-radius:9px;padding:12px 13px;font:inherit;font-size:15px;background:#fbfaf7;color:var(--ink)}
+.field input:focus,.field select:focus{outline:2px solid var(--teal2);outline-offset:1px;border-color:var(--teal2)}
+.form-card .btn{width:100%;margin-top:6px}
+.fine{font-size:11.5px;color:var(--muted);margin:10px 0 0;line-height:1.4}
+.success{display:none;background:var(--mint);border:1px solid #bcd9cb;color:var(--teal);border-radius:10px;padding:14px;font-size:14px;margin-top:12px}
+.success.show{display:block}
+section{padding:clamp(44px,6vw,74px) 0;border-top:1px solid var(--line)}
+.sec-head{max-width:62ch;margin-bottom:30px}
+.sec-head h2{font-family:var(--serif);font-size:clamp(1.7rem,3.2vw,2.5rem);letter-spacing:-.03em;margin:0 0 8px;line-height:1.08}
+.sec-head p{color:var(--muted);margin:0}
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.srv-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.srv-grid{grid-template-columns:1fr}}
+.srv{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+.srv .ico{width:40px;height:40px;border-radius:10px;background:var(--mint);display:grid;place-items:center;color:var(--teal);margin-bottom:14px}
+.srv .ico svg{width:21px;height:21px}
+.srv h3{margin:0 0 6px;font-size:1.08rem;letter-spacing:-.01em}
+.srv p{color:var(--muted);font-size:14px;margin:0 0 12px}
+.srv .price{font-weight:800;color:var(--teal)}
+.srv .price small{font-weight:500;color:var(--muted);font-size:12px}
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:760px){.docs{grid-template-columns:1fr}}
+.doc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;gap:14px;align-items:flex-start}
+.avatar{width:52px;height:52px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:19px;flex:none}
+.doc h3{margin:0 0 2px;font-size:1.02rem}
+.doc p{margin:0;font-size:13.5px;color:var(--muted)}
+.benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:700px){.benefits{grid-template-columns:1fr}}
+.benefit{display:flex;gap:14px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.benefit svg{width:22px;height:22px;color:var(--teal2);flex:none;margin-top:3px}
+.benefit h3{margin:0 0 3px;font-size:1rem}
+.benefit p{margin:0;font-size:14px;color:var(--muted)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:860px){.reviews{grid-template-columns:1fr}}
+.review{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+.stars{color:var(--coral);letter-spacing:2px;font-size:13px;margin-bottom:10px}
+.review p{font-size:14.5px;margin:0 0 14px}
+.review b{font-size:13.5px}
+.review span{display:block;font-size:12.5px;color:var(--muted)}
+.faq{border-top:1px solid var(--line);margin-top:6px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;padding:16px 30px 16px 0;font-weight:700;font-size:16px;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:4px;top:50%;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+.faq .a{padding:0 0 18px;color:var(--muted);font-size:15px;max-width:70ch}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:800px){.contact-grid{grid-template-columns:1fr}}
+.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px}
+.contact-card h3{margin:0 0 14px;font-family:var(--serif);font-size:1.35rem}
+.contact-row{display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px}
+.contact-row:first-of-type{border-top:0}
+.contact-row b{min-width:86px;color:var(--muted);font-weight:600;font-size:13px}
+.map{background:linear-gradient(135deg,#e8f0ea,#d7e6dc);border:1px solid var(--line);border-radius:14px;min-height:280px;position:relative;overflow:hidden}
+.map::before,.map::after{content:"";position:absolute;background:rgba(255,255,255,.65)}
+.map::before{left:0;right:0;top:42%;height:14px;transform:rotate(-8deg)}
+.map::after{top:0;bottom:0;left:38%;width:12px;transform:rotate(6deg)}
+.map .pin{position:absolute;left:47%;top:41%;width:18px;height:18px;border-radius:50% 50% 50% 0;background:var(--coral);transform:rotate(-45deg);box-shadow:0 6px 16px rgba(224,101,58,.45)}
+.map .label{position:absolute;left:16px;bottom:16px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:12.5px;color:var(--ink)}
+footer{background:var(--teal);color:#cfe2da;padding:40px 0 28px;margin-top:20px}
+footer .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px}
+footer a{color:#fff;text-decoration:none}
+.demo-badge{position:fixed;right:14px;bottom:14px;z-index:40;background:var(--ink);color:#fff;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:999px;opacity:.85}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7"><path d="M12 4c-2.6 0-3.4 1.4-5 1.4S4 4.6 4 7.6c0 3.2 1.7 5.1 2.3 8.2.4 2.2.8 4.2 2.1 4.2 1.5 0 1.4-2.4 1.8-4.5.3-1.6.8-2.5 1.8-2.5s1.5.9 1.8 2.5c.4 2.1.3 4.5 1.8 4.5 1.3 0 1.7-2 2.1-4.2.6-3.1 2.3-5 2.3-8.2 0-3-1.4-2.2-3-2.2s-2.4-1.4-5-1.4Z"/></svg></span>
+      <span>Дентал Хаус<small>Стоматология в Казани</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="links">Меню</button>
+    <nav class="links" id="links">
+      <a href="#services">Услуги</a>
+      <a href="#doctors">Врачи</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="btn" href="#book">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="border-top:0">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Стоматология полного цикла</p>
+        <h1>Лечим зубы <em>без боли</em> и очередей</h1>
+        <p class="lead">Диагностика, лечение, гигиена, имплантация и брекеты в одном месте. Приём по записи, без ожидания в коридоре. Первая консультация — бесплатно.</p>
+        <div class="cta"><a class="btn" href="#book">Записаться на приём</a></div>
+        <div class="trust">
+          <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10 4 4 8-9"/></svg>12 лет практики</span>
+          <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10 4 4 8-9"/></svg>Гарантия на работы</span>
+          <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 10 4 4 8-9"/></svg>Без навязывания</span>
+        </div>
+      </div>
+      <div class="form-card" id="book">
+        <h2>Запись за 30 секунд</h2>
+        <p class="note">Перезвоним в течение 15 минут в рабочее время.</p>
+        <form id="bookForm" novalidate>
+          <div class="field"><label for="name">Имя</label><input id="name" name="name" type="text" placeholder="Как к вам обращаться" required></div>
+          <div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required></div>
+          <div class="field"><label for="service">Услуга</label>
+            <select id="service" name="service">
+              <option>Консультация</option><option>Лечение кариеса</option><option>Профессиональная гигиена</option><option>Имплантация</option><option>Брекеты</option><option>Не знаю, нужна диагностика</option>
+            </select>
+          </div>
+          <div class="field"><label for="date">Удобная дата</label><input id="date" name="date" type="date"></div>
+          <button class="btn" type="submit">Записаться</button>
+          <p class="fine">Нажимая кнопку, вы соглашаетесь на обработку персональных данных. Это демо-форма: данные никуда не отправляются.</p>
+          <div class="success" id="ok">Готово! Это демо. В реальном проекте заявка уходит в CRM или Telegram.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">Услуги и цены</p><h2>Понятный прайс без «от»</h2><p>Цены фиксированы после диагностики. Никаких доплат в процессе.</p></div>
+      <div class="srv-grid">
+        <div class="srv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 4c-2.6 0-3.4 1.4-5 1.4S4 4.6 4 7.6c0 3.2 1.7 5.1 2.3 8.2.4 2.2.8 4.2 2.1 4.2 1.5 0 1.4-2.4 1.8-4.5.3-1.6.8-2.5 1.8-2.5s1.5.9 1.8 2.5c.4 2.1.3 4.5 1.8 4.5 1.3 0 1.7-2 2.1-4.2.6-3.1 2.3-5 2.3-8.2 0-3-1.4-2.2-3-2.2s-2.4-1.4-5-1.4Z"/></svg></div><h3>Лечение кариеса</h3><p>Пломба из светового композита, шлифовка, проверка прикуса.</p><div class="price">4 500 ₽ <small>/ зуб</small></div></div>
+        <div class="srv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12h16M6 12V8m4 4V7m4 5V8m4 4v-3"/><path d="M5 16h14"/></svg></div><h3>Профгигиена</h3><p>Ультразвук, Air Flow, полировка, фторирование.</p><div class="price">3 900 ₽</div></div>
+        <div class="srv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M8 7h8M6 11h12"/></svg></div><h3>Имплантация</h3><p>Имплант, формирователь, коронка. Поэтапная оплата.</p><div class="price">от 35 000 ₽</div></div>
+        <div class="srv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 9h16v10H4zM8 9V6h8v3M9 13h6"/></svg></div><h3>Брекеты</h3><p>Металлические и керамические, план лечения на 12–18 месяцев.</p><div class="price">от 120 000 ₽</div></div>
+        <div class="srv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 4v16M6 8h12M7 15h10"/></svg></div><h3>Детский приём</h3><p>Адаптация, серебрение, лечение молочных зубов.</p><div class="price">2 500 ₽</div></div>
+        <div class="srv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div><h3>Срочная помощь</h3><p>Острая боль, скол, выпала пломба. Приём в день обращения.</p><div class="price">от 1 500 ₽</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="doctors">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">Врачи</p><h2>Кто будет вас лечить</h2><p>Три профильных специалиста, а не «врач на все случаи».</p></div>
+      <div class="docs">
+        <div class="doc"><div class="avatar">АМ</div><div><h3>Алина Морозова</h3><p>Терапевт, эндодонтия. 9 лет практики. Лечение под микроскопом.</p></div></div>
+        <div class="doc"><div class="avatar">ИК</div><div><h3>Илья Ковалёв</h3><p>Хирург-имплантолог. 12 лет. Одномоментная имплантация.</p></div></div>
+        <div class="doc"><div class="avatar">ЕС</div><div><h3>Елена Соколова</h3><p>Ортодонт. Брекеты и элайнеры, взрослые и подростки.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">Почему мы</p><h2>Четыре вещи, которые важны на приёме</h2></div>
+      <div class="benefits">
+        <div class="benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><h3>Приём по времени</h3><p>Не сидите в очереди: слот закреплён за вами.</p></div></div>
+        <div class="benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12h16M12 4v16"/></svg><div><h3>Лечение без боли</h3><p>Анестезия с расчётом дозы, седация по показаниям.</p></div></div>
+        <div class="benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m4 12 5 5L20 6"/></svg><div><h3>Фиксированная смета</h3><p>Стоимость согласуем до начала лечения.</p></div></div>
+        <div class="benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 4v5c0 4-3 7-7 9-4-2-7-5-7-9V7z"/></svg><div><h3>Гарантия</h3><p>Гарантийный осмотр и бесплатная коррекция.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">Отзывы</p><h2>Что говорят пациенты</h2><p>Демо-отзывы для примера. В реальном проекте — ссылки на Яндекс.Карты и 2ГИС.</p></div>
+      <div class="reviews">
+        <div class="review"><div class="stars">★★★★★</div><p>«Боялась лечить зубы 10 лет. Здесь сделали всё за два визита, без боли и лишних процедур».</p><b>Марина, 34</b><span>Лечение кариеса</span></div>
+        <div class="review"><div class="stars">★★★★★</div><p>«Пришёл с острой болью в 18:40, приняли в тот же день. Смета совпала с итогом до рубля».</p><b>Артём, 28</b><span>Срочная помощь</span></div>
+        <div class="review"><div class="stars">★★★★★</div><p>«Поставили имплант, через полгода коронку. Отдельное спасибо за нормальные объяснения на каждом этапе».</p><b>Светлана, 47</b><span>Имплантация</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">Вопросы</p><h2>Коротко о важном</h2></div>
+      <div class="faq">
+        <details open><summary>Первая консультация платная?</summary><div class="a">Нет. Осмотр, план лечения и смета — бесплатно. Платите только за выбранные процедуры.</div></details>
+        <details><summary>Можно ли записаться в день обращения?</summary><div class="a">Да, если есть свободный слот. Для острой боли держим два резервных окна в день.</div></details>
+        <details><summary>Есть ли рассрочка?</summary><div class="a">Да, на лечение от 30 000 ₽ — без процентов на 6 месяцев.</div></details>
+        <details><summary>Лечите детей?</summary><div class="a">Да, с 3 лет. Первый визит — адаптационный, без лечения, чтобы ребёнок привык.</div></details>
+        <details><summary>Где находится клиника?</summary><div class="a">Казань, ул. Профсоюзная, 12. Парковка во дворе, вход с улицы.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">Контакты</p><h2>Приходите или запишитесь онлайн</h2></div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Дентал Хаус</h3>
+          <div class="contact-row"><b>Адрес</b><span>Казань, ул. Профсоюзная, 12</span></div>
+          <div class="contact-row"><b>Телефон</b><span>+7 (843) 000-00-00</span></div>
+          <div class="contact-row"><b>Часы</b><span>Пн–Пт 09:00–20:00, Сб 10:00–16:00</span></div>
+          <div class="contact-row"><b>Почта</b><span>hello@dentalhouse.example</span></div>
+          <div class="contact-row"><b>Оплата</b><span>Карта, наличные, рассрочка</span></div>
+          <div class="cta" style="margin-top:18px"><a class="btn" href="#book">Записаться</a></div>
+        </div>
+        <div class="map" aria-label="Схема расположения клиники"><span class="pin"></span><span class="label">Профсоюзная, 12 · 5 минут от метро</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Дентал Хаус. Демо-лендинг для портфолио.</span>
+    <span>Сделано: HTML/CSS/JS · без конструктора</span>
+  </div>
+</footer>
+<div class="demo-badge">Демо · не реальная клиника</div>
+
+<script>
+const burger=document.getElementById('burger'),links=document.getElementById('links');
+if(burger){burger.addEventListener('click',()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o)});links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');burger.setAttribute('aria-expanded','false')}})}
+const form=document.getElementById('bookForm'),ok=document.getElementById('ok');
+if(form){form.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('name'),p=document.getElementById('phone');let bad=false;[n,p].forEach(el=>{el.style.borderColor='';if(!el.value.trim()){el.style.borderColor='#e0653a';bad=true}});const digits=p.value.replace(/\D/g,'');if(digits.length<10){p.style.borderColor='#e0653a';bad=true}if(bad)return;ok.classList.add('show');form.reset();setTimeout(()=>ok.classList.remove('show'),6000)})}
+const date=document.getElementById('date');if(date){const d=new Date();d.setDate(d.getDate()+1);date.min=d.toISOString().slice(0,10)}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"Дентал Хаус","description":"Стоматология полного цикла: лечение, гигиена, имплантация, брекеты.","address":{"@type":"PostalAddress","addressLocality":"Казань","streetAddress":"ул. Профсоюзная, 12"},"telephone":"+7-843-000-00-00","openingHours":"Mo-Fr 09:00-20:00,Sa 10:00-16:00","priceRange":"1500-120000 RUB"}
+</script>
+</body>
+</html>

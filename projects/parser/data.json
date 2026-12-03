@@ -1,0 +1,1477 @@
+{
+  "source": "https://webscraper.io/test-sites/e-commerce/allinone",
+  "generatedAt": "2026-11-30T23:20:55.361Z",
+  "count": 147,
+  "items": [
+    {
+      "id": "laptops-1",
+      "category": "laptops",
+      "name": "Asus VivoBook X441NA-GA190",
+      "price": 295.99,
+      "rating": 3,
+      "reviews": 14,
+      "description": "Asus VivoBook X441NA-GA190 Chocolate Black, 14\", Celeron N3450, 4GB, 128GB SSD, Endless OS, ENG kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/60"
+    },
+    {
+      "id": "laptops-2",
+      "category": "laptops",
+      "name": "Prestigio SmartBook 133S Dark Grey",
+      "price": 299,
+      "rating": 2,
+      "reviews": 8,
+      "description": "Prestigio SmartBook 133S Dark Grey, 13.3\" FHD IPS, Celeron N3350 1.1GHz, 4GB, 32GB, Windows 10 Pro + Office 365 1 gadam",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/61"
+    },
+    {
+      "id": "laptops-3",
+      "category": "laptops",
+      "name": "Prestigio SmartBook 133S Gold",
+      "price": 299,
+      "rating": 4,
+      "reviews": 12,
+      "description": "Prestigio SmartBook 133S Gold, 13.3\" FHD IPS, Celeron N3350 1.1GHz, 4GB, 32GB, Windows 10 Pro + Office 365 1 gadam",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/62"
+    },
+    {
+      "id": "laptops-4",
+      "category": "laptops",
+      "name": "Aspire E1-510",
+      "price": 306.99,
+      "rating": 3,
+      "reviews": 2,
+      "description": "15.6\", Pentium N3520 2.16GHz, 4GB, 500GB, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/32"
+    },
+    {
+      "id": "laptops-5",
+      "category": "laptops",
+      "name": "Lenovo V110-15IAP",
+      "price": 321.94,
+      "rating": 3,
+      "reviews": 5,
+      "description": "Lenovo V110-15IAP, 15.6\" HD, Celeron N3350 1.1GHz, 4GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/63"
+    },
+    {
+      "id": "laptops-6",
+      "category": "laptops",
+      "name": "Lenovo V110-15IAP",
+      "price": 356.49,
+      "rating": 2,
+      "reviews": 6,
+      "description": "Asus VivoBook 15 X540NA-GQ008T Chocolate Black, 15.6\" HD, Pentium N4200, 4GB, 500GB, Windows 10 Home, En kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/64"
+    },
+    {
+      "id": "laptops-7",
+      "category": "laptops",
+      "name": "Hewlett Packard 250 G6 Dark Ash Silver",
+      "price": 364.46,
+      "rating": 1,
+      "reviews": 12,
+      "description": "Hewlett Packard 250 G6 Dark Ash Silver, 15.6\" HD, Celeron N3060 1.6GHz, 4GB, 128GB SSD, DOS",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/65"
+    },
+    {
+      "id": "laptops-8",
+      "category": "laptops",
+      "name": "Acer Aspire 3 A315-31 Black",
+      "price": 372.7,
+      "rating": 2,
+      "reviews": 2,
+      "description": "Acer Aspire 3 A315-31 Black, 15.6\" HD, Celeron N3350 1.1GHz, 4GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/66"
+    },
+    {
+      "id": "laptops-9",
+      "category": "laptops",
+      "name": "Acer Aspire A315-31-C33J",
+      "price": 379.94,
+      "rating": 2,
+      "reviews": 0,
+      "description": "Acer Aspire A315-31-C33J Black 15.6\", HD, Celeron N3350, 4GB DDR3L, 128GB, Windows 10 Home, ENG",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/67"
+    },
+    {
+      "id": "laptops-10",
+      "category": "laptops",
+      "name": "Acer Aspire ES1-572 Black",
+      "price": 379.95,
+      "rating": 4,
+      "reviews": 9,
+      "description": "Acer Aspire ES1-572 Black, 15.6\" HD, Core i3-6006U, 4GB, 128GB SSD, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/68"
+    },
+    {
+      "id": "laptops-11",
+      "category": "laptops",
+      "name": "Acer Aspire 3 A315-31 Black",
+      "price": 391.48,
+      "rating": 4,
+      "reviews": 10,
+      "description": "Acer Aspire 3 A315-31 Black, 15.6\" HD, Pentium N4200 1.1GHz, 4GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/69"
+    },
+    {
+      "id": "laptops-12",
+      "category": "laptops",
+      "name": "Acer Aspire 3 A315-21",
+      "price": 393.88,
+      "rating": 3,
+      "reviews": 9,
+      "description": "Acer Aspire 3 A315-21, 15.6\", AMD A4-9120. 4GB. 128GB SSD, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/70"
+    },
+    {
+      "id": "laptops-13",
+      "category": "laptops",
+      "name": "Asus VivoBook Max",
+      "price": 399,
+      "rating": 1,
+      "reviews": 4,
+      "description": "Asus VivoBook Max X541NA-GQ041 Black Chocolate, 15.6\" HD, Pentium N4200 1.1GHz, 4GB, 500GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/45"
+    },
+    {
+      "id": "laptops-14",
+      "category": "laptops",
+      "name": "Asus VivoBook E502NA-GO022T Dark Blue",
+      "price": 399.99,
+      "rating": 4,
+      "reviews": 3,
+      "description": "Asus VivoBook E502NA-GO022T Dark Blue, 15.6\" HD, Pentium N4200 1.1GHz, 4GB, 128GB SSD, Windows 10 Home, En/Ru kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/71"
+    },
+    {
+      "id": "laptops-15",
+      "category": "laptops",
+      "name": "Lenovo ThinkPad E31-80",
+      "price": 404.23,
+      "rating": 1,
+      "reviews": 12,
+      "description": "Lenovo ThinkPad E31-80, 13.3\" HD, Celeron 3855U 1.6GHz, 4GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/72"
+    },
+    {
+      "id": "laptops-16",
+      "category": "laptops",
+      "name": "Acer Aspire 3 A315-31 Black",
+      "price": 408.98,
+      "rating": 4,
+      "reviews": 10,
+      "description": "Acer Aspire 3 A315-31 Black, 15.6\" HD, Pentium N4200 1.1GHz, 4GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/73"
+    },
+    {
+      "id": "laptops-17",
+      "category": "laptops",
+      "name": "Lenovo V110-15ISK",
+      "price": 409.63,
+      "rating": 3,
+      "reviews": 9,
+      "description": "Lenovo V110-15ISK, 15.6\" HD, Core i3-6006U, 8GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/74"
+    },
+    {
+      "id": "laptops-18",
+      "category": "laptops",
+      "name": "Acer Aspire ES1-732 Black",
+      "price": 410.46,
+      "rating": 4,
+      "reviews": 14,
+      "description": "Acer Aspire ES1-732 Black, 17.3\" HD+, Celeron, N3350, 4GB, 1TB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/75"
+    },
+    {
+      "id": "laptops-19",
+      "category": "laptops",
+      "name": "Asus VivoBook 15 X540NA-GQ026T",
+      "price": 410.66,
+      "rating": 4,
+      "reviews": 4,
+      "description": "Asus VivoBook 15 X540NA-GQ026T Chocolate Black, 15.6\" HD, Pentium N4200, 4GB, 128GB SSD, Windows 10 Home, En/Ru kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/76"
+    },
+    {
+      "id": "laptops-20",
+      "category": "laptops",
+      "name": "Packard 255 G2",
+      "price": 416.99,
+      "rating": 2,
+      "reviews": 2,
+      "description": "15.6\", AMD E2-3800 1.3GHz, 4GB, 500GB, Windows 8.1",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/31"
+    },
+    {
+      "id": "laptops-21",
+      "category": "laptops",
+      "name": "Asus EeeBook R416NA-FA014T",
+      "price": 433.3,
+      "rating": 1,
+      "reviews": 1,
+      "description": "Asus EeeBook R416NA-FA014T, 14\" FHD, Pentium N4200, 4GB, 128GB eMMC, Windows 10 Home, Eng kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/77"
+    },
+    {
+      "id": "laptops-22",
+      "category": "laptops",
+      "name": "Acer Aspire 3 A315-51",
+      "price": 436.29,
+      "rating": 1,
+      "reviews": 1,
+      "description": "Acer Aspire 3 A315-51, 15.6\" HD, Core i3-6006U, 4GB, 1TB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/78"
+    },
+    {
+      "id": "laptops-23",
+      "category": "laptops",
+      "name": "Acer Aspire ES1-572 Black",
+      "price": 436.29,
+      "rating": 1,
+      "reviews": 2,
+      "description": "Acer Aspire ES1-572 Black, 15.6\" HD, Core i3-6006U, 4GB, 500GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/79"
+    },
+    {
+      "id": "laptops-24",
+      "category": "laptops",
+      "name": "Acer Extensa 15 (2540) Black",
+      "price": 439.73,
+      "rating": 4,
+      "reviews": 6,
+      "description": "Acer Extensa 15 (2540) Black, 15.6\" HD, Core i5-7200U, 4GB, 500GB, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/80"
+    },
+    {
+      "id": "laptops-25",
+      "category": "laptops",
+      "name": "Acer Aspire ES1-572 Black",
+      "price": 454.62,
+      "rating": 1,
+      "reviews": 9,
+      "description": "Acer Aspire ES1-572 Black, 15.6\" HD, Core i5-7200U, 4GB, 500GB, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/81"
+    },
+    {
+      "id": "laptops-26",
+      "category": "laptops",
+      "name": "Lenovo V110-15ISK",
+      "price": 454.73,
+      "rating": 2,
+      "reviews": 2,
+      "description": "Lenovo V110-15ISK, 15.6\" HD, Core i3-6006U, 4GB, 128GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/82"
+    },
+    {
+      "id": "laptops-27",
+      "category": "laptops",
+      "name": "Acer Aspire A315-51-33TG",
+      "price": 457.38,
+      "rating": 3,
+      "reviews": 9,
+      "description": "Acer Aspire A315-51-33TG, Black 15.6\" HD, Core i3-7100U, 4GB DDR4, 128GB SSD, Windows 10 Home, ENG",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/83"
+    },
+    {
+      "id": "laptops-28",
+      "category": "laptops",
+      "name": "Lenovo V110-15IKB",
+      "price": 465.95,
+      "rating": 1,
+      "reviews": 7,
+      "description": "Lenovo V110-15IKB, 15.6\" HD, Core i5-7200U, 4GB, 500GB, DOS",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/84"
+    },
+    {
+      "id": "laptops-29",
+      "category": "laptops",
+      "name": "Asus VivoBook 15 X540UA-DM260 Chocolate Black",
+      "price": 468.56,
+      "rating": 3,
+      "reviews": 1,
+      "description": "Asus VivoBook 15 X540UA-DM260 Chocolate Black, 15.6\" FHD, Core i3-6006U, 4GB, 256GB SSD, Endless OS, En kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/85"
+    },
+    {
+      "id": "laptops-30",
+      "category": "laptops",
+      "name": "Acer Aspire ES1-572 Black",
+      "price": 469.1,
+      "rating": 3,
+      "reviews": 5,
+      "description": "Acer Aspire ES1-572 Black, 15.6\" HD, Core i3-6006U, 4GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/86"
+    },
+    {
+      "id": "laptops-31",
+      "category": "laptops",
+      "name": "Lenovo V510 Black",
+      "price": 484.23,
+      "rating": 3,
+      "reviews": 8,
+      "description": "Lenovo V510 Black, 14\" HD, Core i3-6006U, 4GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/87"
+    },
+    {
+      "id": "laptops-32",
+      "category": "laptops",
+      "name": "Acer Aspire ES1-572 Black",
+      "price": 485.9,
+      "rating": 3,
+      "reviews": 6,
+      "description": "Acer Aspire ES1-572 Black, 15.6\" HD, Core i5-7200U, 4GB, 128GB SSD, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/88"
+    },
+    {
+      "id": "laptops-33",
+      "category": "laptops",
+      "name": "Lenovo V510 Black",
+      "price": 487.8,
+      "rating": 2,
+      "reviews": 9,
+      "description": "Lenovo V510 Black, 15.6\" HD, Core i3-6006U, 4GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/89"
+    },
+    {
+      "id": "laptops-34",
+      "category": "laptops",
+      "name": "Acer Swift 1 SF113-31 Silver",
+      "price": 488.64,
+      "rating": 3,
+      "reviews": 4,
+      "description": "Acer Swift 1 SF113-31 Silver, 13.3\" FHD, Pentium N4200, 4GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/90"
+    },
+    {
+      "id": "laptops-35",
+      "category": "laptops",
+      "name": "Dell Vostro 15",
+      "price": 488.78,
+      "rating": 4,
+      "reviews": 14,
+      "description": "Dell Vostro 15 (3568) Black, 15.6\" FHD, Core i5-7200U, 4GB, 128GB SSD, Radeon R5 M420 2GB, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/46"
+    },
+    {
+      "id": "laptops-36",
+      "category": "laptops",
+      "name": "Acer Aspire 3 A315-51 Black",
+      "price": 494.71,
+      "rating": 4,
+      "reviews": 2,
+      "description": "Acer Aspire 3 A315-51 Black, 15.6\" FHD, Core i3-7100U, 4GB, 500GB + 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/91"
+    },
+    {
+      "id": "laptops-37",
+      "category": "laptops",
+      "name": "Dell Vostro 15 (3568) Red",
+      "price": 497.17,
+      "rating": 1,
+      "reviews": 9,
+      "description": "Dell Vostro 15 (3568) Red, 15.6\" HD, Core i5-7200U, 4GB, 1TB, Radeon R5 M420 2GB, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/92"
+    },
+    {
+      "id": "laptops-38",
+      "category": "laptops",
+      "name": "Lenovo V510 Black",
+      "price": 498.23,
+      "rating": 3,
+      "reviews": 5,
+      "description": "Lenovo V510 Black, 15.6\" FHD, Core i3-7100U, 4GB, 128GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/93"
+    },
+    {
+      "id": "laptops-39",
+      "category": "laptops",
+      "name": "HP 250 G3",
+      "price": 520.99,
+      "rating": 2,
+      "reviews": 13,
+      "description": "15.6\", Core i5-4210U, 4GB, 500GB, Windows 8.1",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/42"
+    },
+    {
+      "id": "laptops-40",
+      "category": "laptops",
+      "name": "Acer Spin 5",
+      "price": 564.98,
+      "rating": 2,
+      "reviews": 0,
+      "description": "Acer Spin 5 SP513-51 Black, 13.3\" FHD Touch, Core i3-7100U, 4GB, 128GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/47"
+    },
+    {
+      "id": "laptops-41",
+      "category": "laptops",
+      "name": "HP 350 G1",
+      "price": 577.99,
+      "rating": 2,
+      "reviews": 10,
+      "description": "15.6\", Core i5-4200U, 4GB, 750GB, Radeon HD8670M 2GB, Windows",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/44"
+    },
+    {
+      "id": "laptops-42",
+      "category": "laptops",
+      "name": "Aspire E1-572G",
+      "price": 581.99,
+      "rating": 1,
+      "reviews": 2,
+      "description": "15.6\", Core i5-4200U, 8GB, 1TB, Radeon R7 M265, Windows 8.1",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/36"
+    },
+    {
+      "id": "laptops-43",
+      "category": "laptops",
+      "name": "Pavilion",
+      "price": 609.99,
+      "rating": 1,
+      "reviews": 4,
+      "description": "15.6\", Core i5-4200U, 6GB, 750GB, Windows 8.1",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/38"
+    },
+    {
+      "id": "laptops-44",
+      "category": "laptops",
+      "name": "Acer Aspire A515-51-5654",
+      "price": 679,
+      "rating": 2,
+      "reviews": 9,
+      "description": "Acer Aspire A515-51-5654, Black, 15.6\", FHD, Core i5-8250U, 8GB DDR4, 256GB SSD, Windows 10 Home, ENG",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/48"
+    },
+    {
+      "id": "laptops-45",
+      "category": "laptops",
+      "name": "Dell Inspiron 15",
+      "price": 679,
+      "rating": 2,
+      "reviews": 7,
+      "description": "Dell Inspiron 15 (5567) Fog Gray, 15.6\" FHD, Core i5-7200U, 8GB, 1TB, Radeon R7 M445 4GB, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/49"
+    },
+    {
+      "id": "laptops-46",
+      "category": "laptops",
+      "name": "Asus VivoBook S14",
+      "price": 729,
+      "rating": 1,
+      "reviews": 2,
+      "description": "Asus VivoBook S14 (S406UA-BV041T) Starry Grey, 14\", Core i5-8250U, 8GB, 256GB SSD, Windows 10 Home, Eng kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/50"
+    },
+    {
+      "id": "laptops-47",
+      "category": "laptops",
+      "name": "ProBook",
+      "price": 739.99,
+      "rating": 4,
+      "reviews": 8,
+      "description": "14\", Core i5 2.6GHz, 4GB, 500GB, Win7 Pro 64bit",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/34"
+    },
+    {
+      "id": "laptops-48",
+      "category": "laptops",
+      "name": "Inspiron 15",
+      "price": 745.99,
+      "rating": 3,
+      "reviews": 12,
+      "description": "Moon Silver, 15.6\", Core i7-4510U, 8GB, 1TB, Radeon HD R7 M265 2GB,",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/39"
+    },
+    {
+      "id": "laptops-49",
+      "category": "laptops",
+      "name": "Asus ROG STRIX GL553VD-DM256",
+      "price": 799,
+      "rating": 2,
+      "reviews": 7,
+      "description": "Asus ROG STRIX GL553VD-DM256, 15.6\" FHD, Core i5-7300HQ, 8GB, 1TB, GeForce GTX 1050 2GB, No OS",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/51"
+    },
+    {
+      "id": "laptops-50",
+      "category": "laptops",
+      "name": "Acer Nitro 5 AN515-51",
+      "price": 809,
+      "rating": 1,
+      "reviews": 0,
+      "description": "Acer Nitro 5 AN515-51, 15.6\" FHD IPS, Core i5-7300HQ, 8GB, 1TB, GeForce GTX 1050 2GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/52"
+    },
+    {
+      "id": "laptops-51",
+      "category": "laptops",
+      "name": "Asus ROG STRIX GL553VD-DM256",
+      "price": 899,
+      "rating": 1,
+      "reviews": 7,
+      "description": "Asus ROG STRIX GL553VD-DM256, 15.6\" FHD, Core i5-7300HQ, 8GB, 1TB, GeForce GTX 1050 2GB, No OS + Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/53"
+    },
+    {
+      "id": "laptops-52",
+      "category": "laptops",
+      "name": "Lenovo ThinkPad L570",
+      "price": 999,
+      "rating": 3,
+      "reviews": 11,
+      "description": "Lenovo ThinkPad L570, 15.6\" FHD, Core i7-7500U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/54"
+    },
+    {
+      "id": "laptops-53",
+      "category": "laptops",
+      "name": "ThinkPad Yoga",
+      "price": 1033.99,
+      "rating": 2,
+      "reviews": 13,
+      "description": "12.5\" Touch, Core i3-4010U, 4GB, 500GB + 16GB SSD Cache,",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/37"
+    },
+    {
+      "id": "laptops-54",
+      "category": "laptops",
+      "name": "Lenovo ThinkPad L460",
+      "price": 1096.02,
+      "rating": 4,
+      "reviews": 14,
+      "description": "Lenovo ThinkPad L460, 14\" FHD IPS, Core i7-6600U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/94"
+    },
+    {
+      "id": "laptops-55",
+      "category": "laptops",
+      "name": "Dell Inspiron 15 (7567) Black",
+      "price": 1098.42,
+      "rating": 1,
+      "reviews": 7,
+      "description": "Dell Inspiron 15 (7567) Black, 15.6\" FHD, Core i5-7300HQ, 8GB, 256GB SSD, GeForce GTX 1050 4GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/95"
+    },
+    {
+      "id": "laptops-56",
+      "category": "laptops",
+      "name": "MSI GL72M 7RDX",
+      "price": 1099,
+      "rating": 4,
+      "reviews": 1,
+      "description": "MSI GL72M 7RDX, 17.3\" FHD, Core i5-7300HQ, 8GB, 1TB + 128GB SSD, GeForce GTX 1050 2GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/96"
+    },
+    {
+      "id": "laptops-57",
+      "category": "laptops",
+      "name": "MSI GL72M 7RDX",
+      "price": 1099,
+      "rating": 1,
+      "reviews": 9,
+      "description": "Asus ROG Strix GL553VD-DM535T, 15.6\" FHD, Core i7-7700HQ, 8GB, 1TB + 128GB SSD, GeForce GTX 1050 2GB, Windows 10 Home, Eng kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/97"
+    },
+    {
+      "id": "laptops-58",
+      "category": "laptops",
+      "name": "Asus ROG Strix GL553VD-DM535T",
+      "price": 1101.83,
+      "rating": 2,
+      "reviews": 4,
+      "description": "Apple MacBook Air 13.3\", Core i5 1.8GHz, 8GB, 128GB SSD, Intel HD 4000, RUS",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/98"
+    },
+    {
+      "id": "laptops-59",
+      "category": "laptops",
+      "name": "Dell Latitude 5280",
+      "price": 1102.66,
+      "rating": 1,
+      "reviews": 8,
+      "description": "Dell Latitude 5280, 12.5\" HD, Core i5-7300U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/99"
+    },
+    {
+      "id": "laptops-60",
+      "category": "laptops",
+      "name": "Dell Latitude 5480",
+      "price": 1110.14,
+      "rating": 3,
+      "reviews": 4,
+      "description": "Dell Latitude 5480, 14\" FHD, Core i5-7300U, 8GB, 500GB, Linux + Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/100"
+    },
+    {
+      "id": "laptops-61",
+      "category": "laptops",
+      "name": "Lenovo Legion Y520-15IKBM",
+      "price": 1112.91,
+      "rating": 4,
+      "reviews": 1,
+      "description": "Lenovo Legion Y520-15IKBM, Black, 15.6\" FHD IPS, Core i5-7300HQ, 8 GB, 128GB SSD + 2 TB HDD, NVIDIA GeForce GTX 1060 6 GB, FreeDOS + Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/101"
+    },
+    {
+      "id": "laptops-62",
+      "category": "laptops",
+      "name": "Toshiba Portege Z30-C-16J Grey",
+      "price": 1114.55,
+      "rating": 1,
+      "reviews": 0,
+      "description": "Toshiba Portege Z30-C-16J Grey, 13.3\" FHD, Core i5-6200U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/102"
+    },
+    {
+      "id": "laptops-63",
+      "category": "laptops",
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "price": 1123.87,
+      "rating": 2,
+      "reviews": 1,
+      "description": "Acer Predator Helios 300 (PH317-51), 17.3\" FHD IPS, Core i5-7300HQ, 8GB, 1TB + 128GB SSD, GeForce GTX 1050Ti 4GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/103"
+    },
+    {
+      "id": "laptops-64",
+      "category": "laptops",
+      "name": "Acer Aspire 7 A715-71G",
+      "price": 1123.87,
+      "rating": 2,
+      "reviews": 4,
+      "description": "Acer Aspire 7 A715-71G, 15.6\" FHD IPS, Core i7-7700HQ, 8GB, 128GB SSD + 1TB HDD, GTX 1050 Ti 4GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/104"
+    },
+    {
+      "id": "laptops-65",
+      "category": "laptops",
+      "name": "Dell Inspiron 17 2in1 (7779) Silver",
+      "price": 1124.2,
+      "rating": 3,
+      "reviews": 10,
+      "description": "Dell Inspiron 17 2in1 (7779) Silver, 17.3\" FHD Touch, Core i5-7200U, 12GB, 1TB, GeForce GT940MX 2GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/105"
+    },
+    {
+      "id": "laptops-66",
+      "category": "laptops",
+      "name": "Dell Latitude 5480",
+      "price": 1133.82,
+      "rating": 4,
+      "reviews": 14,
+      "description": "Dell Latitude 5480, 14\" FHD, Core i5-7300U, 8GB, 500GB, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/106"
+    },
+    {
+      "id": "laptops-67",
+      "category": "laptops",
+      "name": "Lenovo Legion Y520",
+      "price": 1133.91,
+      "rating": 1,
+      "reviews": 13,
+      "description": "Lenovo Legion Y520, 15.6\" FHD, Core i7-7700HQ, 8GB, 128 GB SSD + 1TB HDD, GTX 1050 4GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/107"
+    },
+    {
+      "id": "laptops-68",
+      "category": "laptops",
+      "name": "Asus AsusPro Advanced BU401LA-FA271G Dark Grey",
+      "price": 1139.54,
+      "rating": 3,
+      "reviews": 7,
+      "description": "Asus AsusPro Advanced BU401LA-FA271G Dark Grey, 14\", Core i5-4210U, 4GB, 128GB SSD, Win7 Pro 64bit, ENG",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/108"
+    },
+    {
+      "id": "laptops-69",
+      "category": "laptops",
+      "name": "Acer Nitro 5 AN515-51",
+      "price": 1140.62,
+      "rating": 3,
+      "reviews": 14,
+      "description": "Acer Nitro 5 AN515-51, 15.6\" FHD IPS, Core i7-7700HQ, 8GB, 256GB SSD +1TB, GeForce GTX 1050 Ti 4GB, Windows 10 Home + Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/109"
+    },
+    {
+      "id": "laptops-70",
+      "category": "laptops",
+      "name": "Dell Latitude 5480",
+      "price": 1143.4,
+      "rating": 4,
+      "reviews": 5,
+      "description": "Dell Latitude 5480, 14\" FHD, Core i5-7440HQ, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/110"
+    },
+    {
+      "id": "laptops-71",
+      "category": "laptops",
+      "name": "Dell Inspiron 15 (7567) Black",
+      "price": 1144.2,
+      "rating": 1,
+      "reviews": 2,
+      "description": "Dell Inspiron 15 (7567) Black, 15.6\" FHD, Core i7-7700HQ, 8GB, 1TB, GeForce GTX 1050 Ti 4GB, Linux + Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/111"
+    },
+    {
+      "id": "laptops-72",
+      "category": "laptops",
+      "name": "Dell Latitude 5580",
+      "price": 1144.4,
+      "rating": 3,
+      "reviews": 10,
+      "description": "Dell Latitude 5580, 15.6\" FHD, Core i5-7300U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/112"
+    },
+    {
+      "id": "laptops-73",
+      "category": "laptops",
+      "name": "Lenovo Legion Y520-15IKBM",
+      "price": 1149,
+      "rating": 3,
+      "reviews": 11,
+      "description": "Lenovo Legion Y520-15IKBM, 15.6\" FHD IPS, Core i7-7700HQ, 8GB, 128GB SSD + 1TB, GeForce GTX 1060 Max-Q 6GB, DOS",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/55"
+    },
+    {
+      "id": "laptops-74",
+      "category": "laptops",
+      "name": "MSI GP62M 7RDX Leopard",
+      "price": 1149,
+      "rating": 1,
+      "reviews": 11,
+      "description": "MSI GP62M 7RDX Leopard, 15.6\" FHD, Core i7-7700HQ, 8GB, 1TB + 128GB SSD, GeForce GTX 1050 2GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/113"
+    },
+    {
+      "id": "laptops-75",
+      "category": "laptops",
+      "name": "Lenovo Yoga 720 Grey",
+      "price": 1149.73,
+      "rating": 2,
+      "reviews": 12,
+      "description": "Lenovo Yoga 720 Grey, 15.6\" FHD IPS, Core i5-7300HQ, 8GB, 256GB SSD, GeForce GTX 1050 2GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/114"
+    },
+    {
+      "id": "laptops-76",
+      "category": "laptops",
+      "name": "Toshiba Portege Z30-C-16L Grey",
+      "price": 1154.04,
+      "rating": 1,
+      "reviews": 7,
+      "description": "Toshiba Portege Z30-C-16L Grey, 13.3\" FHD, Core i7-6500U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/115"
+    },
+    {
+      "id": "laptops-77",
+      "category": "laptops",
+      "name": "Acer TravelMate P645-S-511A Black",
+      "price": 1170.1,
+      "rating": 1,
+      "reviews": 0,
+      "description": "Acer TravelMate P645-S-511A Black, 14\" FHD IPS, Core i5-5200U, 8GB, 256GB SSD, 3G, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/116"
+    },
+    {
+      "id": "laptops-78",
+      "category": "laptops",
+      "name": "Dell Latitude 5580",
+      "price": 1178.19,
+      "rating": 3,
+      "reviews": 6,
+      "description": "Dell Latitude 5580, 15.6\" FHD, Core i5-7300U, 16GB, 256GB SSD, Linux + Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/117"
+    },
+    {
+      "id": "laptops-79",
+      "category": "laptops",
+      "name": "ThinkPad T540p",
+      "price": 1178.99,
+      "rating": 1,
+      "reviews": 2,
+      "description": "15.6\", Core i5-4200M, 4GB, 500GB, Win7 Pro 64bit",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/33"
+    },
+    {
+      "id": "laptops-80",
+      "category": "laptops",
+      "name": "MSI GS63 7RD Stealth",
+      "price": 1179,
+      "rating": 1,
+      "reviews": 2,
+      "description": "MSI GS63 7RD Stealth, 15.6\" FHD IPS, Core i7-7700HQ, 8GB, 256GB SSD, GeForce GTX 1050 2GB, DOS + Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/118"
+    },
+    {
+      "id": "laptops-81",
+      "category": "laptops",
+      "name": "Dell Latitude 5480",
+      "price": 1187.88,
+      "rating": 3,
+      "reviews": 5,
+      "description": "Dell Latitude 5480, 14\" FHD, Core i5-7300U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/119"
+    },
+    {
+      "id": "laptops-82",
+      "category": "laptops",
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "price": 1187.98,
+      "rating": 3,
+      "reviews": 14,
+      "description": "Acer Predator Helios 300 (PH317-51), 17.3\" FHD IPS, Core i7-7700HQ. 8GB, 128GB SSD +1TB, GeForce GTX 1050Ti 4GB, Linux + Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/120"
+    },
+    {
+      "id": "laptops-83",
+      "category": "laptops",
+      "name": "MSI GL62M 7REX",
+      "price": 1199,
+      "rating": 1,
+      "reviews": 7,
+      "description": "MSI GL62M 7REX, 15.6\" FHD, Core i7-7700HQ, 8GB, 1TB + 128GB SSD, GeForce GTX 1050 Ti 2GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/121"
+    },
+    {
+      "id": "laptops-84",
+      "category": "laptops",
+      "name": "MSI GL62M 7REX2",
+      "price": 1199,
+      "rating": 2,
+      "reviews": 12,
+      "description": "MSI GL62M 7REX2, 15.6\" FHD, Core i7-7700HQ, 8GB, 1TB + 128GB SSD, GeForce GTX 1050 Ti 2GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/122"
+    },
+    {
+      "id": "laptops-85",
+      "category": "laptops",
+      "name": "Lenovo Yoga 910 Grey",
+      "price": 1199.73,
+      "rating": 3,
+      "reviews": 7,
+      "description": "Lenovo Yoga 910 Grey, 13.9\" FHD Touch, Core i5-7200U, 8GB, 256GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/123"
+    },
+    {
+      "id": "laptops-86",
+      "category": "laptops",
+      "name": "Toshiba Portege X30-D-10J Black/Blue",
+      "price": 1203.41,
+      "rating": 4,
+      "reviews": 13,
+      "description": "Toshiba Portege X30-D-10J Black/Blue, 13.3\" FHD IPS, Core i5-7200U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/124"
+    },
+    {
+      "id": "laptops-87",
+      "category": "laptops",
+      "name": "Lenovo IdeaPad Miix 510 Platinum Silver",
+      "price": 1212.16,
+      "rating": 4,
+      "reviews": 0,
+      "description": "Lenovo IdeaPad Miix 510 Platinum Silver, 12.2\" IPS Touch, Core i5-7200U, 8GB, 256GB SSD, 4G, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/125"
+    },
+    {
+      "id": "laptops-88",
+      "category": "laptops",
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "price": 1221.58,
+      "rating": 1,
+      "reviews": 9,
+      "description": "Acer Predator Helios 300 (PH317-51), 17.3\" FHD IPS, Core i7-7700HQ, 8GB, 1TB + 128GB SSD, GeForce GTX 1050 Ti 4GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/126"
+    },
+    {
+      "id": "laptops-89",
+      "category": "laptops",
+      "name": "ThinkPad Yoga",
+      "price": 1223.99,
+      "rating": 3,
+      "reviews": 2,
+      "description": "12.5\" Touch, Core i5 4200U, 8GB, 500GB + 16GB SSD Cache, Windows",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/43"
+    },
+    {
+      "id": "laptops-90",
+      "category": "laptops",
+      "name": "Asus VivoBook Pro 15 N580VN-FI006T Gold Metal",
+      "price": 1235.49,
+      "rating": 2,
+      "reviews": 10,
+      "description": "Asus VivoBook Pro 15 N580VN-FI006T Gold Metal, 15.6\" UHD, Core i7-7700HQ, 16GB, 1TB + 256GB SSD, GeForce MX150 2GB, Windows 10 Home, Eng kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/127"
+    },
+    {
+      "id": "laptops-91",
+      "category": "laptops",
+      "name": "Dell Latitude 5480",
+      "price": 1238.37,
+      "rating": 2,
+      "reviews": 0,
+      "description": "Dell Latitude 5480, 14\" FHD, Core i7-7600U, 8GB, 256GB SSD, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/128"
+    },
+    {
+      "id": "laptops-92",
+      "category": "laptops",
+      "name": "Asus ZenBook UX530UX-FY040T Blue",
+      "price": 1239.2,
+      "rating": 1,
+      "reviews": 14,
+      "description": "Asus ZenBook UX530UX-FY040T Blue, 15.6\" FHD, Core i7-7500U, 8GB, 512GB SSD, GeForce GTX950M 2GB, Windows 10 Home, Eng kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/129"
+    },
+    {
+      "id": "laptops-93",
+      "category": "laptops",
+      "name": "ThinkPad X230",
+      "price": 1244.99,
+      "rating": 3,
+      "reviews": 10,
+      "description": "12.5\", Core i5 2.6GHz, 8GB, 180GB SSD, Win7 Pro 64bit",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/41"
+    },
+    {
+      "id": "laptops-94",
+      "category": "laptops",
+      "name": "Asus ROG Strix GL753VE-GC096T",
+      "price": 1259,
+      "rating": 4,
+      "reviews": 7,
+      "description": "Asus ROG Strix GL753VE-GC096T, 17.3\" FHD, Core i7-7700HQ, 8GB, 1TB + 128GB SSD, GeForce GTX 1050 Ti 4GB, Windows 10 Home, Eng kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/130"
+    },
+    {
+      "id": "laptops-95",
+      "category": "laptops",
+      "name": "Apple MacBook Air 13\"",
+      "price": 1260.13,
+      "rating": 4,
+      "reviews": 8,
+      "description": "Apple MacBook Air 13\", i5 1.8GHz, 8GB, 256GB SSD, Intel HD 6000, ENG",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/131"
+    },
+    {
+      "id": "laptops-96",
+      "category": "laptops",
+      "name": "Dell Latitude 5480",
+      "price": 1271.06,
+      "rating": 1,
+      "reviews": 13,
+      "description": "Dell Latitude 5480, 14\" FHD, Core i7-7600U, 8GB, 1TB, GeForce GT930MX, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/132"
+    },
+    {
+      "id": "laptops-97",
+      "category": "laptops",
+      "name": "Hewlett Packard Spectre 13-v106na Dark Ash Silver",
+      "price": 1273.11,
+      "rating": 3,
+      "reviews": 8,
+      "description": "Hewlett Packard Spectre 13-v106na Dark Ash Silver, 13.3\" FHD IPS, Core i5-7200U, 8GB, 256GB SSD, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/133"
+    },
+    {
+      "id": "laptops-98",
+      "category": "laptops",
+      "name": "Dell XPS 13",
+      "price": 1281.99,
+      "rating": 3,
+      "reviews": 4,
+      "description": "13.3\" Touch, Core i5-4210U, 8GB, 128GB SSD, Windows 8.1",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/40"
+    },
+    {
+      "id": "laptops-99",
+      "category": "laptops",
+      "name": "Toshiba Portege Z30-C-16K Grey",
+      "price": 1294.74,
+      "rating": 1,
+      "reviews": 6,
+      "description": "Toshiba Portege Z30-C-16K Grey, 13.3\" FHD, Core i5-6200U, 8GB, 256GB SSD, 4G, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/134"
+    },
+    {
+      "id": "laptops-100",
+      "category": "laptops",
+      "name": "MSI GL62VR 7RFX",
+      "price": 1299,
+      "rating": 3,
+      "reviews": 1,
+      "description": "MSI GL62VR 7RFX, 15.6\" FHD, Core i7-7700HQ, 8GB, 1TB + 256GB SSD, GeForce GTX 1060 3GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/135"
+    },
+    {
+      "id": "laptops-101",
+      "category": "laptops",
+      "name": "Dell Latitude 5480",
+      "price": 1310.39,
+      "rating": 3,
+      "reviews": 8,
+      "description": "Dell Latitude 5480, 14\" FHD, Core i7-7600U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/136"
+    },
+    {
+      "id": "laptops-102",
+      "category": "laptops",
+      "name": "ThinkPad X240",
+      "price": 1311.99,
+      "rating": 3,
+      "reviews": 12,
+      "description": "12.5\", Core i5-4300U, 8GB, 240GB SSD, Win7 Pro 64bit",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/35"
+    },
+    {
+      "id": "laptops-103",
+      "category": "laptops",
+      "name": "Hewlett Packard ProBook 640 G3",
+      "price": 1326.83,
+      "rating": 1,
+      "reviews": 2,
+      "description": "Hewlett Packard ProBook 640 G3, 14\" FHD, Core i7-7600U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/137"
+    },
+    {
+      "id": "laptops-104",
+      "category": "laptops",
+      "name": "Apple MacBook Pro 13\" Space Gray",
+      "price": 1333,
+      "rating": 1,
+      "reviews": 0,
+      "description": "Apple MacBook Pro 13\" Space Gray, Core i5 2.3GHz, 8GB, 128GB SSD, Iris Plus 640, ENG",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/138"
+    },
+    {
+      "id": "laptops-105",
+      "category": "laptops",
+      "name": "Dell Latitude 5580",
+      "price": 1337.28,
+      "rating": 1,
+      "reviews": 6,
+      "description": "Dell Latitude 5580, 15.6\" FHD, Core i7-7600U, 8GB, 256GB SSD, GeForce GT930MX, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/139"
+    },
+    {
+      "id": "laptops-106",
+      "category": "laptops",
+      "name": "Dell Latitude 5480",
+      "price": 1338.37,
+      "rating": 2,
+      "reviews": 11,
+      "description": "Dell Latitude 5480, 14\" FHD, Core i7-7600U, 8GB, 256GB SSD, Linux + Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/140"
+    },
+    {
+      "id": "laptops-107",
+      "category": "laptops",
+      "name": "Dell Latitude 5580",
+      "price": 1341.22,
+      "rating": 3,
+      "reviews": 3,
+      "description": "Dell Latitude 5580, 15.6\" FHD, Core i7-7600U, 16GB, 256GB SSD, GeForce GT930MX, Linux",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/141"
+    },
+    {
+      "id": "laptops-108",
+      "category": "laptops",
+      "name": "Apple MacBook Air 13\"",
+      "price": 1347.78,
+      "rating": 2,
+      "reviews": 11,
+      "description": "Apple MacBook Air 13\", Intel Core i5 1.8GHz, 8GB, 256GB SSD, Intel HD 6000, RUS",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/142"
+    },
+    {
+      "id": "laptops-109",
+      "category": "laptops",
+      "name": "Lenovo ThinkPad T470",
+      "price": 1349.23,
+      "rating": 1,
+      "reviews": 5,
+      "description": "Lenovo ThinkPad T470, 14\" FHD IPS, Core i5-7200U, 8GB, 256GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/143"
+    },
+    {
+      "id": "laptops-110",
+      "category": "laptops",
+      "name": "Lenovo ThinkPad Yoga 370 Black",
+      "price": 1362.24,
+      "rating": 2,
+      "reviews": 12,
+      "description": "Lenovo ThinkPad Yoga 370 Black, 13.3\" FHD IPS Touch, Core i5-7200U, 8GB, 256GB SSD, 4G, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/144"
+    },
+    {
+      "id": "laptops-111",
+      "category": "laptops",
+      "name": "Toshiba Portege X20W-D-10V Black/Blue",
+      "price": 1366.32,
+      "rating": 1,
+      "reviews": 11,
+      "description": "Toshiba Portege X20W-D-10V Black/Blue, 12.5\" FHD Touch, Core i7-7500U, 8GB, 512GB SSD, Windows 10 Pro",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/145"
+    },
+    {
+      "id": "laptops-112",
+      "category": "laptops",
+      "name": "Asus ASUSPRO B9440UA-GV0279R Gray",
+      "price": 1381.13,
+      "rating": 1,
+      "reviews": 4,
+      "description": "Asus ASUSPRO B9440UA-GV0279R Gray, 14\" FHD, Core i7-7500U, 16GB, 512GB SSD, Windows 10 Pro, Eng kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/146"
+    },
+    {
+      "id": "laptops-113",
+      "category": "laptops",
+      "name": "Lenovo Legion Y720",
+      "price": 1399,
+      "rating": 3,
+      "reviews": 8,
+      "description": "Lenovo Legion Y720, 15.6\" FHD IPS, Core i7-7700HQ, 8GB, 128GB SSD + 2TB HDD, GeForce GTX 1060 6GB, DOS, RGB backlit keyboard",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/56"
+    },
+    {
+      "id": "laptops-114",
+      "category": "laptops",
+      "name": "Asus ROG Strix GL702VM-GC146T",
+      "price": 1399,
+      "rating": 3,
+      "reviews": 10,
+      "description": "Asus ROG Strix GL702VM-GC146T, 17.3\" FHD, Core i7-7700HQ, 8GB, 1TB + 128GB SSD, GeForce GTX 1060 3GB, Windows 10 Home, Eng kbd",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/147"
+    },
+    {
+      "id": "laptops-115",
+      "category": "laptops",
+      "name": "Asus ROG Strix GL702ZC-GC154T",
+      "price": 1769,
+      "rating": 4,
+      "reviews": 7,
+      "description": "Asus ROG Strix GL702ZC-GC154T, 17.3\" FHD, Ryzen 7 1700, 16GB, 256GB + 1TB HDD, Radeon RX 580 4GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/57"
+    },
+    {
+      "id": "laptops-116",
+      "category": "laptops",
+      "name": "Asus ROG Strix GL702ZC-GC209T",
+      "price": 1769,
+      "rating": 1,
+      "reviews": 8,
+      "description": "Asus ROG Strix GL702ZC-GC209T, 17.3\" FHD IPS, Ryzen 7 1700, 16GB, 256GB SSD + 1TB HDD, Radeon RX 580 4GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/58"
+    },
+    {
+      "id": "laptops-117",
+      "category": "laptops",
+      "name": "Asus ROG Strix SCAR Edition GL503VM-ED115T",
+      "price": 1799,
+      "rating": 3,
+      "reviews": 8,
+      "description": "Asus ROG Strix SCAR Edition GL503VM-ED115T, 15.6\" FHD 120Hz, Core i7-7700HQ, 16GB, 256GB SSD + 1TB SSHD, GeForce GTX 1060 6GB, Windows 10 Home",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/59"
+    },
+    {
+      "id": "phones-1",
+      "category": "phones",
+      "name": "Nokia 123",
+      "price": 24.99,
+      "rating": 3,
+      "reviews": 11,
+      "description": "7 day battery",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/1"
+    },
+    {
+      "id": "phones-2",
+      "category": "phones",
+      "name": "LG Optimus",
+      "price": 57.99,
+      "rating": 3,
+      "reviews": 11,
+      "description": "3.2\" screen",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/2"
+    },
+    {
+      "id": "phones-3",
+      "category": "phones",
+      "name": "Samsung Galaxy",
+      "price": 93.99,
+      "rating": 3,
+      "reviews": 3,
+      "description": "5 mpx. Android 5.0",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/3"
+    },
+    {
+      "id": "phones-4",
+      "category": "phones",
+      "name": "Nokia X",
+      "price": 109.99,
+      "rating": 4,
+      "reviews": 4,
+      "description": "Andoid, Jolla dualboot",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/4"
+    },
+    {
+      "id": "phones-5",
+      "category": "phones",
+      "name": "Sony Xperia",
+      "price": 118.99,
+      "rating": 1,
+      "reviews": 6,
+      "description": "GPS, waterproof",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/5"
+    },
+    {
+      "id": "phones-6",
+      "category": "phones",
+      "name": "Ubuntu Edge",
+      "price": 499.99,
+      "rating": 1,
+      "reviews": 2,
+      "description": "Sapphire glass",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/6"
+    },
+    {
+      "id": "phones-7",
+      "category": "phones",
+      "name": "Iphone",
+      "price": 899.99,
+      "rating": 1,
+      "reviews": 10,
+      "description": "White",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/7"
+    },
+    {
+      "id": "phones-8",
+      "category": "phones",
+      "name": "Iphone",
+      "price": 899.99,
+      "rating": 2,
+      "reviews": 8,
+      "description": "Silver",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/8"
+    },
+    {
+      "id": "phones-9",
+      "category": "phones",
+      "name": "Iphone",
+      "price": 899.99,
+      "rating": 1,
+      "reviews": 1,
+      "description": "Black",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/9"
+    },
+    {
+      "id": "tablets-1",
+      "category": "tablets",
+      "name": "Lenovo IdeaTab",
+      "price": 69.99,
+      "rating": 3,
+      "reviews": 7,
+      "description": "7\" screen, Android",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/10"
+    },
+    {
+      "id": "tablets-2",
+      "category": "tablets",
+      "name": "IdeaTab A3500L",
+      "price": 88.99,
+      "rating": 4,
+      "reviews": 7,
+      "description": "Black, 7\" IPS, Quad-Core 1.2GHz, 8GB, Android 4.2",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/15"
+    },
+    {
+      "id": "tablets-3",
+      "category": "tablets",
+      "name": "Acer Iconia",
+      "price": 96.99,
+      "rating": 1,
+      "reviews": 7,
+      "description": "7\" screen, Android, 16GB",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/11"
+    },
+    {
+      "id": "tablets-4",
+      "category": "tablets",
+      "name": "Galaxy Tab 3",
+      "price": 97.99,
+      "rating": 2,
+      "reviews": 2,
+      "description": "7\", 8GB, Wi-Fi, Android 4.2, White",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/18"
+    },
+    {
+      "id": "tablets-5",
+      "category": "tablets",
+      "name": "Iconia B1-730HD",
+      "price": 99.99,
+      "rating": 3,
+      "reviews": 1,
+      "description": "Black, 7\", 1.6GHz Dual-Core, 8GB, Android 4.4",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/27"
+    },
+    {
+      "id": "tablets-6",
+      "category": "tablets",
+      "name": "Memo Pad HD 7",
+      "price": 101.99,
+      "rating": 2,
+      "reviews": 10,
+      "description": "IPS, Dual-Core 1.2GHz, 8GB, Android 4.3",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/23"
+    },
+    {
+      "id": "tablets-7",
+      "category": "tablets",
+      "name": "Asus MeMO Pad",
+      "price": 102.99,
+      "rating": 4,
+      "reviews": 14,
+      "description": "7\" screen, Android, 8GB",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/12"
+    },
+    {
+      "id": "tablets-8",
+      "category": "tablets",
+      "name": "Amazon Kindle",
+      "price": 103.99,
+      "rating": 4,
+      "reviews": 3,
+      "description": "6\" screen, wifi",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/13"
+    },
+    {
+      "id": "tablets-9",
+      "category": "tablets",
+      "name": "Galaxy Tab 3",
+      "price": 107.99,
+      "rating": 2,
+      "reviews": 14,
+      "description": "7\", 8GB, Wi-Fi, Android 4.2, Yellow",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/22"
+    },
+    {
+      "id": "tablets-10",
+      "category": "tablets",
+      "name": "IdeaTab A8-50",
+      "price": 121.99,
+      "rating": 2,
+      "reviews": 13,
+      "description": "Blue, 8\" IPS, Quad-Core 1.3GHz, 16GB, Android 4.2",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/28"
+    },
+    {
+      "id": "tablets-11",
+      "category": "tablets",
+      "name": "MeMO Pad 7",
+      "price": 130.99,
+      "rating": 1,
+      "reviews": 11,
+      "description": "White, 7\", Atom 1.2GHz, 8GB, Android 4.4",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/20"
+    },
+    {
+      "id": "tablets-12",
+      "category": "tablets",
+      "name": "IdeaTab A3500-H",
+      "price": 148.99,
+      "rating": 2,
+      "reviews": 9,
+      "description": "Blue, 7\" IPS, Quad-Core 1.3GHz, 8GB, 3G, Android 4.2",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/17"
+    },
+    {
+      "id": "tablets-13",
+      "category": "tablets",
+      "name": "IdeaTab S5000",
+      "price": 172.99,
+      "rating": 3,
+      "reviews": 8,
+      "description": "Silver, 7\" IPS, Quad-Core 1.2Ghz, 16GB, 3G, Android 4.2",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/26"
+    },
+    {
+      "id": "tablets-14",
+      "category": "tablets",
+      "name": "Galaxy Tab 4",
+      "price": 233.99,
+      "rating": 4,
+      "reviews": 1,
+      "description": "LTE (SM-T235), Quad-Core 1.2GHz, 8GB, Black",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/21"
+    },
+    {
+      "id": "tablets-15",
+      "category": "tablets",
+      "name": "Galaxy Tab",
+      "price": 251.99,
+      "rating": 3,
+      "reviews": 14,
+      "description": "16GB, White",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/16"
+    },
+    {
+      "id": "tablets-16",
+      "category": "tablets",
+      "name": "MeMo PAD FHD 10",
+      "price": 320.99,
+      "rating": 2,
+      "reviews": 7,
+      "description": "White, 10.1\" IPS, 1.6GHz, 2GB, 16GB, Android 4.2",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/25"
+    },
+    {
+      "id": "tablets-17",
+      "category": "tablets",
+      "name": "Galaxy Note",
+      "price": 399.99,
+      "rating": 4,
+      "reviews": 12,
+      "description": "10.1\", 3G, Android 4.0, Garnet Red",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/29"
+    },
+    {
+      "id": "tablets-18",
+      "category": "tablets",
+      "name": "Galaxy Note",
+      "price": 489.99,
+      "rating": 3,
+      "reviews": 9,
+      "description": "12.2\", 32GB, WiFi, Android 4.4, White",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/19"
+    },
+    {
+      "id": "tablets-19",
+      "category": "tablets",
+      "name": "iPad Mini Retina",
+      "price": 537.99,
+      "rating": 2,
+      "reviews": 8,
+      "description": "Wi-Fi + Cellular, 32GB, Silver",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/14"
+    },
+    {
+      "id": "tablets-20",
+      "category": "tablets",
+      "name": "Galaxy Note 10.1",
+      "price": 587.99,
+      "rating": 2,
+      "reviews": 6,
+      "description": "10.1\", 32GB, Black",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/24"
+    },
+    {
+      "id": "tablets-21",
+      "category": "tablets",
+      "name": "Apple iPad Air",
+      "price": 603.99,
+      "rating": 3,
+      "reviews": 7,
+      "description": "Wi-Fi, 64GB, Silver",
+      "url": "https://webscraper.io/test-sites/e-commerce/allinone/product/30"
+    }
+  ]
+}
