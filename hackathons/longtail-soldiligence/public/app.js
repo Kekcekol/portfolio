@@ -247,6 +247,20 @@
       sources.appendChild(li);
     });
 
+    var traceBox = $("trace");
+    clear(traceBox);
+    (report.trace || []).forEach(function (step) {
+      var row = el("div", "trace-row");
+      var left = el("div", "trace-left");
+      left.appendChild(el("span", "trace-dot " + (step.status || "ok"), ""));
+      left.appendChild(el("b", "", step.step));
+      row.appendChild(left);
+      row.appendChild(el("span", "trace-detail", step.detail));
+      row.appendChild(el("span", "trace-status " + (step.status || "ok"), step.status || "ok"));
+      traceBox.appendChild(row);
+    });
+    $("tracePanel").hidden = !(report.trace && report.trace.length);
+
     $("memo").textContent = report.memo;
     $("downloadLink").href = "/api/memo?mint=" + encodeURIComponent(report.mint);
 

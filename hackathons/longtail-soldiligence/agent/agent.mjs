@@ -184,6 +184,15 @@ export async function runAgent(mint) {
 
   const risk = buildRisk({ token, chart, solana, largestAccounts: holderSummary, rug, warnings });
 
+  const trace = [
+    { step: "validate", status: "ok", detail: "Mint address passed base58 validation." },
+    { step: "solana", status: mintData ? "ok" : "partial", detail: mintData ? "Parsed mint account, supply and slot read." : "Mint lookup failed; report uses partial data." },
+    { step: "coingecko", status: token ? "ok" : "partial", detail: token ? "Market record and 7-day chart loaded." : "No CoinGecko market record; onchain-only context." },
+    { step: "rugcheck", status: rug ? "ok" : "partial", detail: rug ? "Holder and liquidity fallback loaded." : "Holder fallback unavailable." },
+    { step: "score", status: "ok", detail: `${risk.flags.length} risk flags; score ${risk.score}/100.` },
+    { step: "memo", status: "ok", detail: "Markdown memo generated with source tags." }
+  ];
+
   sources.push({
     label: "[CG] CoinGecko token record",
     url: token?.id ? `https://www.coingecko.com/en/coins/${token.id}` : sourceUrl(mint),
@@ -219,6 +228,7 @@ export async function runAgent(mint) {
     rug,
     risk,
     metrics: risk.metrics,
+    trace,
     warnings,
     sources
   };

@@ -36,6 +36,7 @@ One run is a fixed pipeline:
 3. **Normalize.** CoinGecko market fields, the parsed SPL mint account, supply, the top-20 token accounts and RugCheck's holder/liquidity summary are reduced into one metrics object.
 4. **Score.** A deterministic rule set turns authorities, concentration, liquidity, volume, market cap, momentum and public footprint into severity-tagged flags.
 5. **Write the memo.** Markdown with a snapshot table, flags, positive checks, next steps, sources and data warnings.
+6. **Return a trace.** The report and UI include a six-step run log: validation, Solana, CoinGecko, RugCheck, scoring and memo.
 
 Each figure carries one of three tags:
 
@@ -249,6 +250,10 @@ Known failure modes, and what the agent does about them:
 
 ![Verdict card, risk flags, onchain state, sources and Markdown memo](screenshots/results.jpg)
 
+### Agent trace
+
+![The six-step run log: validate, Solana, CoinGecko, RugCheck, score, memo](screenshots/trace.jpg)
+
 ### Narrow viewport
 
 <img src="screenshots/mobile.jpg" alt="SolDiligence on a phone-sized viewport" width="360">
@@ -278,7 +283,7 @@ Track requirements and where they are met:
 | `.env.example` without keys | [`.env.example`](.env.example), all values empty |
 | Section "How Coingecko API is used" | [How CoinGecko API is used](#how-coingecko-api-is-used) |
 | Section "How Solana is used" | [How Solana is used](#how-solana-is-used) |
-| 2–4 screenshots or GIFs | Three images in [Screenshots](#screenshots) |
+| 2–4 screenshots or GIFs | Four images in [Screenshots](#screenshots) |
 | CoinGecko attribution | [Attribution](#attribution), plus the UI footer and every memo |
 
 ## Repository layout
@@ -301,7 +306,7 @@ longtail-soldiligence/
 │   ├── styles.css
 │   ├── app.js          fetch, render, copy and download the memo
 │   └── favicon.svg
-├── screenshots/        hero.jpg, results.jpg, mobile.jpg
+├── screenshots/        hero.jpg, results.jpg, trace.jpg, mobile.jpg
 └── demo/               soldiligence-demo.mp4 (added with the submission)
 ```
 
