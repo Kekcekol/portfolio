@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SolDiligence — demo</title>
+  <meta name="description" content="A short walkthrough of SolDiligence, a source-linked Solana token due-diligence agent built with CoinGecko data.">
+  <link rel="icon" href="../public/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { --bg:#070b11; --panel:#0d1622; --line:rgba(148,163,184,.18); --text:#e9f0f8; --muted:#93a4bb; --mint:#5eead4; --cyan:#67e8f9; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(900px 480px at 50% -120px, rgba(45,212,191,.13), transparent 65%), var(--bg); color:var(--text); font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; line-height:1.55; }
+    .wrap { width:min(calc(100% - 32px), 980px); margin:0 auto; padding:48px 0 40px; }
+    .brand { display:inline-flex; align-items:center; gap:10px; font-weight:780; letter-spacing:-.02em; }
+    .mark { width:30px; height:30px; display:grid; place-items:center; border-radius:9px; background:linear-gradient(135deg,var(--mint),var(--cyan)); color:#04110f; font-size:11px; font-weight:900; }
+    .eyebrow { color:var(--mint); font-size:11px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; margin-top:44px; }
+    h1 { margin:10px 0 0; font-size:clamp(30px,5vw,48px); line-height:1.02; letter-spacing:-.045em; }
+    .sub { color:var(--muted); margin:14px 0 0; max-width:720px; }
+    .player { margin-top:26px; border:1px solid var(--line); border-radius:18px; overflow:hidden; background:#000; box-shadow:0 30px 80px rgba(0,0,0,.4); }
+    video { display:block; width:100%; height:auto; aspect-ratio:16/9; background:#000; }
+    .meta { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; justify-content:space-between; margin-top:14px; color:#6f8198; font-size:12px; }
+    .meta a { color:var(--cyan); text-decoration:none; }
+    .note { margin-top:22px; padding:16px 18px; border:1px solid var(--line); border-radius:14px; background:rgba(255,255,255,.018); color:var(--muted); font-size:13px; }
+    .note b { color:var(--text); }
+    footer { margin-top:30px; padding-top:16px; border-top:1px solid var(--line); color:#5f7188; font-size:11px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand"><span class="mark">SD</span> SolDiligence</div>
+    <div class="eyebrow">Long Tail · CoinGecko × Superteam</div>
+    <h1>Due diligence that shows its work.</h1>
+    <p class="sub">A short walkthrough of the agent: enter a Solana mint, watch it pull CoinGecko market data and Solana onchain state, read the verdict and source-linked memo.</p>
+
+    <div class="player">
+      <video controls playsinline preload="metadata" poster="../screenshots/hero.jpg" src="soldiligence-demo.mp4">
+        Your browser does not support the video tag. <a href="soldiligence-demo.mp4">Download the MP4</a>.
+      </video>
+    </div>
+    <div class="meta">
+      <span>Recorded from a live local run · BONK sample · no wallet connection</span>
+      <a href="https://github.com/Kekcekol/portfolio/tree/main/hackathons/longtail-soldiligence">View the source ↗</a>
+    </div>
+
+    <div class="note">
+      <b>Live app:</b> the project is a Node server (`node server.mjs`) and is not hosted here. The video is a real run against the live public APIs. Setup, architecture, risk model and the exact CoinGecko/Solana calls are in the <a href="../README.md">README</a>. Market data by the <a href="https://www.coingecko.com/en/api">CoinGecko API</a>; Solana data via public JSON-RPC; RugCheck is an independent holder/liquidity fallback.
+    </div>
+
+    <footer>Built for the Long Tail hackathon. Not financial advice. Not affiliated with CoinGecko, Superteam or RugCheck.</footer>
+  </div>
+</body>
+</html>

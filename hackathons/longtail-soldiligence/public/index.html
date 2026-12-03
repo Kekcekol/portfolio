@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SolDiligence — grounded Solana token due diligence</title>
+  <meta name="description" content="Enter a Solana token mint. SolDiligence combines CoinGecko market data with Solana onchain checks and writes a source-linked due-diligence memo.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to the agent</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="SolDiligence home">
+        <span class="brand-mark" aria-hidden="true">SD</span>
+        <span>SolDiligence<small>Grounded token due diligence</small></span>
+      </a>
+      <div class="header-meta">
+        <span class="pill">Long Tail · CoinGecko × Superteam</span>
+        <a class="ghost-link" href="https://github.com/Kekcekol/portfolio/tree/main/hackathons/longtail-soldiligence" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Agentic research · Solana + CoinGecko</div>
+          <h1>Due diligence that <span class="grad">shows its work.</span></h1>
+          <p class="hero-sub">
+            Enter a Solana token mint. The agent fetches market data, checks the mint and
+            holder concentration onchain, scores the visible risk, and writes a memo where
+            every figure links back to a source.
+          </p>
+          <div class="hero-points">
+            <span><i></i>No wallet connection</span>
+            <span><i></i>Every number sourced</span>
+            <span><i></i>Open source, one command</span>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="What the agent checks">
+          <div class="hero-card-head">
+            <span>Agent checklist</span>
+            <span class="status-dot">live data</span>
+          </div>
+          <ul class="checklist">
+            <li><span>01</span>CoinGecko market record and 7-day price</li>
+            <li><span>02</span>Mint and freeze authority on Solana</li>
+            <li><span>03</span>Top-10 token account concentration</li>
+            <li><span>04</span>Liquidity and momentum flags</li>
+            <li><span>05</span>Source-linked Markdown memo</li>
+          </ul>
+          <div class="hero-card-foot">Heuristics, not a credit rating. Verify before you act.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="wrap">
+        <form class="search-card" id="searchForm" novalidate>
+          <label for="mint">Solana token mint</label>
+          <div class="search-row">
+            <input id="mint" name="mint" type="text" spellcheck="false" autocomplete="off" placeholder="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" aria-describedby="mintHelp">
+            <button class="run-btn" id="runBtn" type="submit">Run agent <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="search-foot">
+            <span id="mintHelp">Base58 mint address, 32–44 characters. No wallet or signature required.</span>
+            <div class="samples" aria-label="Sample tokens">
+              <button type="button" data-mint="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</button>
+              <button type="button" data-mint="JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN">JUP</button>
+              <button type="button" data-mint="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</button>
+              <button type="button" data-mint="EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm">WIF</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="progress" id="progress" hidden aria-live="polite">
+          <div class="progress-head">
+            <span class="spinner" aria-hidden="true"></span>
+            <span id="progressLabel">Starting the agent…</span>
+          </div>
+          <div class="progress-steps" id="progressSteps">
+            <span>Solana state</span><span>CoinGecko data</span><span>Risk scoring</span><span>Memo</span>
+          </div>
+        </div>
+
+        <div class="error-box" id="errorBox" hidden role="alert"></div>
+      </div>
+    </section>
+
+    <section class="results" id="results" hidden>
+      <div class="wrap">
+        <div class="verdict-card">
+          <div class="verdict-left">
+            <div class="token-line">
+              <img id="tokenImage" alt="" width="44" height="44">
+              <div>
+                <div class="token-name"><span id="tokenSymbol">—</span> <span id="tokenName"></span></div>
+                <div class="token-mint" id="tokenMint"></div>
+              </div>
+            </div>
+            <div class="verdict-copy">
+              <div class="eyebrow">Agent verdict</div>
+              <h2 id="verdictTitle">—</h2>
+              <p id="verdictText"></p>
+              <div class="verdict-tags" id="verdictTags"></div>
+            </div>
+          </div>
+          <div class="score-ring" id="scoreRing" aria-label="Risk score">
+            <svg viewBox="0 0 120 120" role="img" aria-hidden="true">
+              <circle cx="60" cy="60" r="50" class="ring-bg"></circle>
+              <circle cx="60" cy="60" r="50" class="ring-value" id="ringValue"></circle>
+            </svg>
+            <div class="score-center">
+              <strong id="scoreValue">—</strong>
+              <span id="scoreGrade">—</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="metrics" id="metrics"></div>
+
+        <div class="two-col">
+          <article class="panel chart-panel">
+            <div class="panel-head">
+              <div>
+                <div class="eyebrow">7-day price</div>
+                <h3>Market context</h3>
+              </div>
+              <span class="source-badge">CoinGecko API</span>
+            </div>
+            <div class="chart" id="chart"></div>
+            <div class="chart-foot" id="chartFoot"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <div>
+                <div class="eyebrow">Onchain state</div>
+                <h3>Authorities &amp; concentration</h3>
+              </div>
+              <span class="source-badge">Solana RPC · RugCheck</span>
+            </div>
+            <div class="onchain" id="onchain"></div>
+          </article>
+        </div>
+
+        <div class="two-col">
+          <article class="panel flags-panel">
+            <div class="panel-head">
+              <div>
+                <div class="eyebrow">Risk flags</div>
+                <h3>What needs attention</h3>
+              </div>
+              <span class="count-badge" id="flagCount">0</span>
+            </div>
+            <div class="flags" id="flags"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <div>
+                <div class="eyebrow">Positive checks</div>
+                <h3>What looks healthy</h3>
+              </div>
+              <span class="count-badge ok" id="positiveCount">0</span>
+            </div>
+            <div class="flags positives" id="positives"></div>
+          </article>
+        </div>
+
+        <div class="two-col">
+          <article class="panel">
+            <div class="panel-head">
+              <div>
+                <div class="eyebrow">Next checks</div>
+                <h3>What a human should verify</h3>
+              </div>
+            </div>
+            <ol class="next-list" id="nextSteps"></ol>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <div>
+                <div class="eyebrow">Sources</div>
+                <h3>Where every number comes from</h3>
+              </div>
+            </div>
+            <ul class="sources" id="sources"></ul>
+          </article>
+        </div>
+
+        <article class="panel memo-panel">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">Markdown memo</div>
+              <h3>Ready to paste into a research note</h3>
+            </div>
+            <div class="memo-actions">
+              <button class="small-btn" id="copyBtn" type="button">Copy</button>
+              <a class="small-btn" id="downloadLink" href="#" download>Download .md</a>
+            </div>
+          </div>
+          <pre class="memo" id="memo"></pre>
+        </article>
+
+        <div class="warnings" id="warnings" hidden></div>
+      </div>
+    </section>
+
+    <section class="how">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">How it works</div>
+          <h2>A small agent, a clear paper trail.</h2>
+        </div>
+        <div class="how-grid">
+          <article>
+            <span class="how-num">1</span>
+            <h3>Fetch the market record</h3>
+            <p>CoinGecko's contract lookup supplies price, market cap, volume, momentum and the 7-day hourly chart.</p>
+          </article>
+          <article>
+            <span class="how-num">2</span>
+            <h3>Read Solana directly</h3>
+            <p>The agent queries the mint account, supply and largest token accounts through Solana JSON-RPC. No wallet needed.</p>
+          </article>
+          <article>
+            <span class="how-num">3</span>
+            <h3>Score the visible risk</h3>
+            <p>A deterministic rule set turns authorities, concentration and liquidity into flags. It does not hide the raw values.</p>
+          </article>
+          <article>
+            <span class="how-num">4</span>
+            <h3>Write the memo</h3>
+            <p>Every figure is tagged with its source. The output is Markdown, so it can be reviewed, diffed or pasted into a note.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>
+        Built for the Long Tail hackathon by CoinGecko API × Superteam. Data by
+        <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer">CoinGecko API</a>.
+        Solana data via public JSON-RPC. This is a research tool, not financial advice.
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/Kekcekol/portfolio/tree/main/hackathons/longtail-soldiligence" target="_blank" rel="noopener noreferrer">Source</a>
+        <a href="https://www.coingecko.com/en/api/attribution" target="_blank" rel="noopener noreferrer">Attribution</a>
+        <a href="#app">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

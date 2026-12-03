@@ -1,0 +1,15 @@
+{
+  "name": "soldiligence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A grounded Solana token due-diligence agent using CoinGecko data and Solana RPC.",
+  "scripts": {
+    "start": "node server.mjs",
+    "agent": "node cli.mjs",
+    "check": "node --check server.mjs && node --check cli.mjs && node --check agent/agent.mjs && node --check agent/coingecko.mjs && node --check agent/solana.mjs && node --check agent/rugcheck.mjs && node --check agent/risk.mjs && node --check agent/memo.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
