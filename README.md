@@ -14,6 +14,15 @@
 | SolDiligence | AI-агент due diligence для токенов Solana: CoinGecko, onchain-авторитеты, risk score, Markdown-мемо с источниками | Node.js, CoinGecko API, Solana RPC | [/hackathons/longtail-soldiligence/demo/](https://kekcekol.github.io/portfolio/hackathons/longtail-soldiligence/demo/) |
 | Solana Breadth | дашборд широты и ротации 20 токенов Solana: breadth, медиана, дисперсия, бакеты, onchain-пульс | Node.js, CoinGecko API, Solana RPC | [/hackathons/longtail-solana-breadth/demo/](https://kekcekol.github.io/portfolio/hackathons/longtail-solana-breadth/demo/) |
 
+## Hackathon builds
+
+Два проекта Superteam Earn × CoinGecko «Long Tail», собраны в окно хакатона, Node 18+, zero dependencies, только чтение публичных данных.
+
+| Проект | Демо | Репозиторий |
+|---|---|---|
+| SolDiligence | [demo](https://kekcekol.github.io/portfolio/hackathons/longtail-soldiligence/demo/) | [hackathons/longtail-soldiligence](https://github.com/Kekcekol/portfolio/tree/main/hackathons/longtail-soldiligence) |
+| Solana Breadth | [demo](https://kekcekol.github.io/portfolio/hackathons/longtail-solana-breadth/demo/) | [hackathons/longtail-solana-breadth](https://github.com/Kekcekol/portfolio/tree/main/hackathons/longtail-solana-breadth) |
+
 ## Структура
 
 ```
